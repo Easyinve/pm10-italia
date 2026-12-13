@@ -1,0 +1,4 @@
+# solo per costruisci_anagrafica.py, da lanciare a mano quando cambiano le stazioni
+-r requirements.txt
+geopandas>=1.0
+shapely>=2.0

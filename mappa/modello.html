@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITOLO__</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ color-scheme:light dark;
+ --dv-titolo:#191b1b; --dv-sommario:#323839; --dv-caption:#4b5254; --dv-separatore:#afb8ba; --dv-griglia:#e3e7e7;
+ --dv-fondo:#ffffff; --dv-mappe-riquadro:#fafafa;
+ --pm-scarsa:#f48f90; --pm-pessima:#e92020; /* Bits/200 e Bits/400 */
+ --dv-seq-1:#e0ebec; --dv-seq-2:#a0c4c8; --dv-seq-3:#5c9da3; --dv-seq-4:#4b7d81;
+ --dv-terra:#f2f2ed; --dv-confini:#a7a79e;
+}
+:root[data-theme="dark"]{
+ --dv-titolo:#e3e7e7; --dv-sommario:#cbd1d2; --dv-caption:#afb8ba; --dv-separatore:#626d6f; --dv-griglia:#424242;
+ --dv-fondo:#0c0d0e; --dv-mappe-riquadro:#131e20;
+ --pm-scarsa:#f48f90; --pm-pessima:#e92020;
+ --dv-seq-1:#3a5e62; --dv-seq-2:#4b7d81; --dv-seq-3:#7eb1b6; --dv-seq-4:#c1d8db;
+ --dv-terra:#323839; --dv-confini:#74746a;
+}
+@media (prefers-color-scheme: dark){
+ :root:not([data-theme="light"]){
+  --dv-titolo:#e3e7e7; --dv-sommario:#cbd1d2; --dv-caption:#afb8ba; --dv-separatore:#626d6f; --dv-griglia:#424242;
+  --dv-fondo:#0c0d0e; --dv-mappe-riquadro:#131e20;
+  --pm-scarsa:#f48f90; --pm-pessima:#e92020;
+  --dv-seq-1:#3a5e62; --dv-seq-2:#4b7d81; --dv-seq-3:#7eb1b6; --dv-seq-4:#c1d8db;
+  --dv-terra:#323839; --dv-confini:#74746a;
+ }
+}
+:root{
+ --dv-font-titolo: var(--type-font-family-primary, Georgia, "Times New Roman", serif);
+ --dv-font: var(--type-font-family-secondary, "Red Hat Text", "Helvetica Neue", Arial, sans-serif);
+ --dv-fs-heading-h2:20px; --dv-fs-summary-xs:16px; --dv-fs-label-small:16px;
+ --dv-fs-label-x-small:14px; --dv-fs-caption-s:14px;
+ --spazio-modulo:32px; --spazio-blocchi:24px; --spazio-legenda:32px;
+}
+@media (max-width:480px){:root{
+ --dv-fs-summary-xs:14px; --dv-fs-label-small:14px; --dv-fs-label-x-small:12px; --dv-fs-caption-s:12px;
+ --spazio-modulo:24px; --spazio-blocchi:16px; --spazio-legenda:24px;
+}}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--dv-fondo);font-family:var(--dv-font);color:var(--dv-titolo)}
+.modulo{max-width:846px;margin:0 auto;padding:var(--spazio-modulo) 0;position:relative}
+.titolo{font-family:var(--dv-font-titolo);font-weight:700;font-size:var(--dv-fs-heading-h2);line-height:1.1;
+ text-wrap:balance;color:var(--dv-titolo);margin:0}
+.sommario{font-size:var(--dv-fs-summary-xs);line-height:1.3;text-wrap:pretty;color:var(--dv-sommario);margin:8px 0 0}
+.sep{border:0;border-top:1px dashed var(--dv-separatore);border-image:repeating-linear-gradient(90deg,var(--dv-separatore) 0 2px,transparent 2px 4px) 1;margin:var(--spazio-blocchi) 0}
+.legenda{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0 0 var(--spazio-legenda);padding:0;list-style:none}
+.legenda li{display:flex;align-items:center;gap:6px;font-size:var(--dv-fs-label-small);line-height:1.1;color:var(--dv-caption)}
+.legenda i{width:12px;height:12px;border-radius:50%;flex:none}
+.riquadro{background:var(--dv-mappe-riquadro);padding:24px 0;position:relative}
+svg.mappa{display:block;width:100%;height:auto;max-height:680px;margin:0 auto;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.regione{fill:var(--dv-terra);stroke:var(--dv-confini);stroke-linejoin:round}
+.punto{stroke:var(--dv-mappe-riquadro)}
+.punto.attivo{stroke:var(--dv-titolo)}
+/* scala dell'indice di qualità dell'aria di ARPA Lombardia (con "pessima" al posto di "molto scarsa"):
+   tre classi entro il limite nella scala sequenziale, oltre il limite rosa (scarsa) e rosso (pessima) */
+.c1{fill:var(--dv-seq-2);background:var(--dv-seq-2)} .c2{fill:var(--dv-seq-3);background:var(--dv-seq-3)}
+.c3{fill:var(--dv-seq-4);background:var(--dv-seq-4)} .c4{fill:var(--pm-scarsa);background:var(--pm-scarsa)}
+.c5{fill:var(--pm-pessima);background:var(--pm-pessima)}
+.legenda b{font-weight:600;color:var(--dv-titolo)}
+.note{font-size:var(--dv-fs-summary-xs);line-height:1.3;color:var(--dv-caption);margin:24px 0 0}
+.note p{margin:0 0 4px}
+.piede{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:47px;margin-top:8px;padding-right:16px}
+.fonte{font-size:var(--dv-fs-caption-s);line-height:1.3;color:var(--dv-caption)}
+.logo{width:80px;height:28px;flex:none;background:var(--dv-caption);
+ -webkit-mask:url("__LOGO__") center/contain no-repeat;mask:url("__LOGO__") center/contain no-repeat}
+.etichetta{position:absolute;pointer-events:none;background:var(--dv-fondo);border:1px solid var(--dv-separatore);
+ padding:8px 10px;font-size:14px;line-height:1.3;max-width:240px;opacity:0;transition:opacity .1s;z-index:2}
+.etichetta.visibile{opacity:1}
+.etichetta b{color:var(--dv-titolo);display:block}
+.etichetta span{color:var(--dv-caption);display:block}
+.etichetta .valore{color:var(--dv-titolo);font-weight:700;display:inline}
+</style>
+</head>
+<body>
+<figure class="modulo" id="modulo" style="margin-top:0;margin-bottom:0">
+  <h2 class="titolo">__TITOLO__</h2>
+  <p class="sommario">__SOMMARIO__</p>
+  <hr class="sep">
+  <ul class="legenda" aria-hidden="true">
+    <li><i class="c1"></i><span><b>Molto buona</b> fino a 20</span></li>
+    <li><i class="c2"></i><span><b>Buona</b> 21-35</span></li>
+    <li><i class="c3"></i><span><b>Accettabile</b> 36-50</span></li>
+    <li><i class="c4"></i><span><b>Scarsa</b> 51-100, oltre il limite</span></li>
+    <li><i class="c5"></i><span><b>Pessima</b> oltre 100</span></li>
+  </ul>
+  <div class="riquadro">
+    <svg class="mappa" id="mappa" role="img" aria-label="__ARIA__"></svg>
+  </div>
+  <div class="note">__NOTE__</div>
+  <hr class="sep" style="margin-bottom:0">
+  <div class="piede">
+    <div class="fonte">Fonte: __FONTE__; dati scaricati il __AGGIORNATO__</div>
+    <div class="logo" role="img" aria-label="Il Post"></div>
+  </div>
+  <div class="etichetta" id="etichetta" role="status" aria-live="polite"></div>
+</figure>
+
+<script>
+const DATI = __DATI__;
+const FONDO = __FONDO__;
+
+const NS = "http://www.w3.org/2000/svg";
+const svg = document.getElementById("mappa");
+const modulo = document.getElementById("modulo");
+const etichetta = document.getElementById("etichetta");
+svg.setAttribute("viewBox", `0 0 ${FONDO.larghezza} ${FONDO.altezza}`);
+
+const RAGGIO = 4.5;       // px sullo schermo, costante a ogni larghezza
+const ANELLO = 1;         // px
+const VICINO = 22;        // px: distanza massima per agganciare un punto al passaggio o al tocco
+
+const gRegioni = document.createElementNS(NS, "g");
+for (const d of FONDO.regioni) {
+  const p = document.createElementNS(NS, "path");
+  p.setAttribute("d", d); p.setAttribute("class", "regione");
+  gRegioni.appendChild(p);
+}
+svg.appendChild(gRegioni);
+
+const classe = v => v <= 20 ? 1 : v <= 35 ? 2 : v <= 50 ? 3 : v <= 100 ? 4 : 5;
+const GIUDIZI = ["", "molto buona", "buona", "accettabile", "scarsa", "pessima"];
+// i valori più alti in primo piano
+const stazioni = DATI.stazioni.slice().sort((a, b) => a.v - b.v);
+const gPunti = document.createElementNS(NS, "g");
+const punti = stazioni.map(s => {
+  const c = document.createElementNS(NS, "circle");
+  c.setAttribute("cx", s.x); c.setAttribute("cy", s.y);
+  c.setAttribute("class", "punto c" + classe(s.v));
+  gPunti.appendChild(c);
+  return c;
+});
+svg.appendChild(gPunti);
+
+let scala = 1;
+function dimensiona() {
+  const r = svg.getBoundingClientRect();
+  scala = Math.min(r.width / FONDO.larghezza, r.height / FONDO.altezza) || 1;
+  for (const p of gRegioni.children) p.style.strokeWidth = 0.75 / scala;
+  punti.forEach(c => {
+    c.setAttribute("r", RAGGIO / scala);
+    c.style.strokeWidth = ANELLO / scala;
+  });
+}
+new ResizeObserver(dimensiona).observe(svg);
+dimensiona();
+
+const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = n => n.toLocaleString("it-IT", { maximumFractionDigits: 0 });
+let attivo = -1;
+
+function trovaVicino(ev) {
+  const pt = svg.createSVGPoint();
+  pt.x = ev.clientX; pt.y = ev.clientY;
+  const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+  let migliore = -1, dmin = (VICINO / scala) ** 2;
+  // dall'ultimo: a parità di distanza vince il punto disegnato sopra
+  for (let i = stazioni.length - 1; i >= 0; i--) {
+    const d = (stazioni[i].x - p.x) ** 2 + (stazioni[i].y - p.y) ** 2;
+    if (d < dmin) { dmin = d; migliore = i; }
+  }
+  return migliore;
+}
+
+function mostra(i) {
+  if (i === attivo) return;
+  if (attivo >= 0) { punti[attivo].classList.remove("attivo"); punti[attivo].setAttribute("r", RAGGIO / scala); }
+  attivo = i;
+  if (i < 0) { etichetta.classList.remove("visibile"); return; }
+  const s = stazioni[i], c = punti[i];
+  c.classList.add("attivo"); c.setAttribute("r", (RAGGIO + 1.5) / scala);
+  gPunti.appendChild(c); // in primo piano
+  etichetta.innerHTML =
+    `<b>${esc(s.comune)}${s.prov ? " (" + esc(s.prov) + ")" : ""}</b>` +
+    `<span><span class="valore">${fmt(s.v)} µg/m³</span>, qualità ${GIUDIZI[classe(s.v)]}</span>` +
+    (s.tipo ? `<span>${esc(s.tipo)}</span>` : "") +
+    (s.dubbio ? `<span>Valore insolitamente alto, da verificare</span>` : "") +
+    (s.approx ? `<span>Posizione approssimata</span>` : "");
+  const rm = modulo.getBoundingClientRect(), rc = c.getBoundingClientRect();
+  const cx = rc.left + rc.width / 2 - rm.left, cy = rc.top + rc.height / 2 - rm.top;
+  etichetta.classList.add("visibile");
+  const w = etichetta.offsetWidth, h = etichetta.offsetHeight;
+  let x = cx + 14, y = cy - h - 10;
+  if (x + w > rm.width) x = cx - w - 14;
+  if (x < 0) x = Math.max(0, Math.min(rm.width - w, cx - w / 2));
+  if (y < 0) y = cy + 14;
+  etichetta.style.left = x + "px"; etichetta.style.top = y + "px";
+}
+
+svg.addEventListener("pointermove", ev => { if (ev.pointerType === "mouse") mostra(trovaVicino(ev)); });
+svg.addEventListener("pointerleave", ev => { if (ev.pointerType === "mouse") mostra(-1); });
+svg.addEventListener("pointerdown", ev => { if (ev.pointerType !== "mouse") mostra(trovaVicino(ev)); });
+document.addEventListener("pointerdown", ev => { if (!svg.contains(ev.target)) mostra(-1); });
+</script>
+</body>
+</html>

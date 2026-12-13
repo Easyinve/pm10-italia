@@ -1,0 +1,77 @@
+name: Aggiorna la mappa del PM10
+
+on:
+  schedule:
+    # 7:30 e 15:30 in inverno (ora italiana): ISPRA e le ARPA pubblicano il giorno precedente
+    # in mattinata, il secondo giro raccoglie chi arriva in ritardo
+    - cron: "30 6 * * *"
+    - cron: "30 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write   # per aggiornare l'archivio nella release
+  pages: write
+  id-token: write
+
+concurrency:
+  group: aggiorna
+  cancel-in-progress: false
+
+env:
+  RELEASE: archivio
+  ARCHIVIO: dati/pm10_italia_giornaliero.csv
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.pubblica.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Installa le dipendenze
+        run: pip install -r requirements.txt
+
+      - name: Scarica l'archivio dalla release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release download "$RELEASE" -p "pm10_italia_giornaliero.csv.gz" -D dati; then
+            gunzip -f "$ARCHIVIO.gz"
+            echo "Archivio: $(wc -l < "$ARCHIVIO") righe"
+          else
+            echo "::warning::Archivio non trovato nella release: si riparte dai soli dati EEA"
+          fi
+
+      - name: Aggiorna dati e mappa
+        run: python pm10_italia.py
+
+      - name: Salva l'archivio nella release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gzip -kf "$ARCHIVIO"
+          gh release view "$RELEASE" >/dev/null 2>&1 || \
+            gh release create "$RELEASE" --title "Archivio dei dati" \
+              --notes "Archivio giornaliero del PM10, aggiornato dal workflow. Non è una versione del codice."
+          gh release upload "$RELEASE" "$ARCHIVIO.gz" --clobber
+
+      - name: Prepara il sito
+        run: |
+          mkdir -p _site/dati
+          cp mappa/pm10_mappa.html _site/index.html
+          cp dati/pm10_italia_ultimo_giorno.csv dati/stazioni_italia.csv "$ARCHIVIO.gz" _site/dati/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: pubblica
+        uses: actions/deploy-pages@v4

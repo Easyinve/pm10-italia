@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+# prodotti dallo script: l'archivio sta in una release, mappa e CSV su GitHub Pages
+dati/pm10_italia_giornaliero.csv*
+dati/pm10_italia_ultimo_giorno.csv
+dati/metadati_stazioni.csv
+mappa/pm10_mappa.html
+_site/

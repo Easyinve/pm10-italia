@@ -1,0 +1,6 @@
+# script giornaliero (pm10_italia.py)
+pandas>=2.2
+pyarrow>=15
+certifi
+pdfplumber>=0.11
+pyproj>=3.6

@@ -1,0 +1,849 @@
+codice_stazione,tipo_stazione,tipo_zona,longitudine,latitudine,posizione,nome_stazione,fonte_regionale,id_regionale,comune,provincia,regione
+IT0063A,industrial,suburban,10.5342,42.9392,EEA,LI-COTONE,,,Piombino,LI,Toscana
+IT0187A,traffic,urban,11.6131,44.8425,EEA,ISONZO,,,Ferrara,FE,Emilia-Romagna
+IT0267A,background,suburban,9.4147,45.3294,EEA,TAVAZZANO,,,Tavazzano con Villavesco,LO,Lombardia
+IT0448A,background,urban,12.3139,45.4294,EEA,VE - Sacca Fisola,ARPAV,500000141,Venezia,VE,Veneto
+IT0455A,traffic,suburban,13.4553,43.6078,EEA,,,,Ancona,AN,Marche
+IT0456A,traffic,urban,13.2219,43.7142,EEA,,,,Senigallia,AN,Marche
+IT0459A,background,suburban,13.3419,43.5989,EEA,CHIARAVALLE2,,,Chiaravalle,AN,Marche
+IT0460A,traffic,urban,13.245,43.5269,EEA,JESI,,,Jesi,AN,Marche
+IT0461A,industrial,suburban,13.3875,43.6333,EEA,FALCONARA SCUOLA,,,Falconara Marittima,AN,Marche
+IT0462A,industrial,suburban,13.3706,43.6361,EEA,,,,Falconara Marittima,AN,Marche
+IT0463A,industrial,suburban,13.39,43.6206,EEA,,,,Falconara Marittima,AN,Marche
+IT0469A,traffic,urban,7.6782,45.0758,EEA,Torino - Consolata,,,Torino,TO,Piemonte
+IT0470A,traffic,urban,7.6953,45.1041,EEA,Torino - Rebaudengo,,,Torino,TO,Piemonte
+IT0477A,traffic,urban,9.1914,45.4956,EEA,MILANO - V.LE MARCHE,,,Milano,MI,Lombardia
+IT0480A,traffic,urban,9.2364,45.5339,EEA,,,,Sesto San Giovanni,MI,Lombardia
+IT0499A,background,urban,10.8591,46.6195,EEA,LA1 Laces,,,Laces/Latsch,BZ,Trentino-Alto Adige/Südtirol
+IT0502A,traffic,urban,11.3418,46.4823,EEA,,,,Bolzano/Bozen,BZ,Trentino-Alto Adige/Südtirol
+IT0505A,background,rural-nearcity,11.4332,46.5897,EEA,,,,Renon/Ritten,BZ,Trentino-Alto Adige/Südtirol
+IT0507A,background,urban,11.6541,46.7149,EEA,BX1 Bressanone,,,Bressanone/Brixen,BZ,Trentino-Alto Adige/Südtirol
+IT0508A,background,urban,11.944,46.7974,EEA,BR1 Brunico,,,Brunico/Bruneck,BZ,Trentino-Alto Adige/Südtirol
+IT0524A,background,urban,9.5164,45.5422,EEA,,,,Cassano d'Adda,MI,Lombardia
+IT0544A,background,suburban,9.8303,44.8239,EEA,LUGAGNANO,,,Lugagnano Val d'Arda,PC,Emilia-Romagna
+IT0545A,background,urban,15.2717,37.08,EEA,,,,Siracusa,SR,Sicilia
+IT0591A,background,urban,11.0394,45.8924,EEA,ROVERETO LGP,,,Rovereto,TN,Trentino-Alto Adige/Südtirol
+IT0592A,background,urban,9.0447,45.5225,EEA,,,,Rho,MI,Lombardia
+IT0593A,traffic,urban,9.0903,45.5092,EEA,,,,Pero,MI,Lombardia
+IT0594A,traffic,urban,10.2236,45.5408,EEA,BRESCIA - BROLETTO,,,Brescia,BS,Lombardia
+IT0611A,background,urban,15.1288,37.1824,EEA,Melilli,,,Melilli,SR,Sicilia
+IT0612A,industrial,suburban,15.1516,37.1226,EEA,,,,Priolo Gargallo,SR,Sicilia
+IT0614A,background,urban,15.1909,37.1561,EEA,Priolo,,,Priolo Gargallo,SR,Sicilia
+IT0615A,industrial,suburban,15.2025,37.1425,EEA,,,,Priolo Gargallo,SR,Sicilia
+IT0618A,background,urban,15.2205,37.2184,EEA,Augusta,,,Augusta,SR,Sicilia
+IT0620A,background,suburban,15.2625,37.0984,EEA,SR - Via Gela,,,Siracusa,SR,Sicilia
+IT0623A,traffic,urban,9.1053,45.4322,EEA,,,,Corsico,MI,Lombardia
+IT0643A,traffic,urban,8.612,44.9066,EEA,,,,Alessandria,AL,Piemonte
+IT0663A,background,urban,11.3686,45.7144,EEA,Schio,ARPAV,500000103,Schio,VI,Veneto
+IT0689A,industrial,rural,8.8689,45.0683,EEA,MEZZANA BIGLI - CASONI BORRONI,,,Mezzana Bigli,PV,Lombardia
+IT0692A,industrial,urban,8.9056,45.1017,EEA,SANNAZZARO,,,Sannazzaro de' Burgondi,PV,Lombardia
+IT0694A,traffic,urban,9.2281,45.5514,EEA,,,,Cinisello Balsamo,MI,Lombardia
+IT0702A,traffic,urban,10.6244,44.6997,EEA,,,,Reggio nell'Emilia,RE,Emilia-Romagna
+IT0703A,background,suburban,11.4539,46.0518,EEA,BORGO VAL,,,Borgo Valsugana,TN,Trentino-Alto Adige/Südtirol
+IT0705A,traffic,urban,9.1958,45.4628,EEA,MILANO - VERZIERE,,,Milano,MI,Lombardia
+IT0706A,background,urban,9.3275,45.4828,EEA,LIMITO,,,Pioltello,MI,Lombardia
+IT0707A,background,urban,9.6439,45.6903,EEA,BERGAMO - VIA MEUCCI,,,Bergamo,BG,Lombardia
+IT0709A,industrial,urban,10.8033,45.1444,EEA,MANTOVA - VIA ARIOSTO,,,Mantova,MN,Lombardia
+IT0721A,traffic,urban,10.9047,44.636,EEA,GIARDINI,,,Modena,MO,Emilia-Romagna
+IT0732A,background,urban,8.8042,45.8361,EEA,,,,Varese,VA,Lombardia
+IT0737A,industrial,suburban,10.0411,45.7136,EEA,,,,Tavernola Bergamasca,BG,Lombardia
+IT0740A,industrial,urban,10.2008,45.655,EEA,SAREZZO,,,Sarezzo,BS,Lombardia
+IT0741A,background,rural,10.2994,45.2489,EEA,,,,Gambara,BS,Lombardia
+IT0742A,background,suburban,10.3858,45.6394,EEA,ODOLO,,,Odolo,BS,Lombardia
+IT0743A,background,urban,10.4808,45.4633,EEA,,,,Lonato del Garda,BS,Lombardia
+IT0753A,background,suburban,10.8445,45.8915,EEA,RIVA GAR,,,Riva del Garda,TN,Trentino-Alto Adige/Südtirol
+IT0755A,traffic,urban,12.0564,44.215,EEA,ROMA,,,Forlì,FC,Emilia-Romagna
+IT0761A,traffic,urban,9.1825,45.4492,EEA,,,,Milano,MI,Lombardia
+IT0771A,traffic,urban,9.0836,45.8044,EEA,COMO - VIALE CATTANEO,,,Como,CO,Lombardia
+IT0775A,background,suburban,9.385,46.1372,EEA,,,,Colico,LC,Lombardia
+IT0776A,traffic,urban,9.3958,45.8494,EEA,LECCO VIA AMENDOLA,,,Lecco,LC,Lombardia
+IT0777A,traffic,urban,9.4062,45.698,EEA,MERATE,,,Merate,LC,Lombardia
+IT0778A,traffic,urban,9.5914,45.5183,EEA,TREVIGLIO,,,Treviglio,BG,Lombardia
+IT0792A,background,rural-nearcity,15.275,38.1605,EEA,Santa Lucia del Mela,,,Santa Lucia del Mela,ME,Sicilia
+IT0794A,background,suburban,15.3015,38.183,EEA,a2a - Pace del Mela,,,Pace del Mela,ME,Sicilia
+IT0804A,background,urban,10.3317,44.7936,EEA,CITTADELLA,,,Parma,PR,Emilia-Romagna
+IT0810A,background,urban,14.2083,37.0792,EEA,,,,Gela,CL,Sicilia
+IT0813A,traffic,urban,14.2536,37.0703,EEA,Gela - Via Venezia,,,Gela,CL,Sicilia
+IT0814A,background,rural,14.3008,37.07,EEA,,,,Gela,CL,Sicilia
+IT0815A,background,suburban,14.2842,37.0622,EEA,Gela - Enimed,,,Gela,CL,Sicilia
+IT0816A,background,rural,14.3169,37.0583,EEA,,,,Gela,CL,Sicilia
+IT0817A,background,urban,14.3956,37.1459,EEA,Niscemi,,,Niscemi,CL,Sicilia
+IT0818A,traffic,suburban,14.3972,37.14,EEA,,,,Niscemi,CL,Sicilia
+IT0825A,traffic,urban,12.4696,41.9474,EEA,,,,Roma,RM,Lazio
+IT0828A,traffic,urban,12.509,41.8831,EEA,L.GO MAGNA GRECIA,,,Roma,RM,Lazio
+IT0832A,traffic,urban,11.8767,43.4625,EEA,AR-REPUBBLICA,,,Arezzo,AR,Toscana
+IT0837A,background,urban,9.5564,45.6331,EEA,FILAGO,,,Filago,BG,Lombardia
+IT0839A,background,suburban,9.705,45.3672,EEA,CREMA,,,Crema,CR,Lombardia
+IT0840A,traffic,suburban,9.8642,45.2847,EEA,SORESINA,,,Soresina,CR,Lombardia
+IT0842A,industrial,rural,10.0072,45.2792,EEA,CORTE DEI CORTESI,,,Corte de' Cortesi con Cignone,CR,Lombardia
+IT0846A,industrial,suburban,10.3131,45.5047,EEA,REZZATO,,,Rezzato,BS,Lombardia
+IT0852A,traffic,urban,8.826,44.4255,EEA,Genova - Ronchi,ARPAL,genovaronchi,Genova,GE,Liguria
+IT0853A,traffic,urban,8.8862,44.4184,EEA,,,,Genova,GE,Liguria
+IT0854A,background,urban,8.9274,44.4182,EEA,Genova - Firenze,ARPAL,genovafirenze,Genova,GE,Liguria
+IT0856A,background,urban,8.941,44.4076,EEA,Genova - Acquasola,ARPAL,genovaacquasola,Genova,GE,Liguria
+IT0858A,background,urban,8.9915,44.3949,EEA,Genova - Quarto,ARPAL,genovaquarto,Genova,GE,Liguria
+IT0860A,traffic,urban,11.2314,43.7858,EEA,FI-MOSSE,,,Firenze,FI,Toscana
+IT0861A,traffic,urban,11.2722,43.7731,EEA,,,,Firenze,FI,Toscana
+IT0862A,background,urban,11.2875,43.7867,EEA,FI-BASSI,,,Firenze,FI,Toscana
+IT0863A,traffic,urban,12.1092,42.4221,EEA,VITERBO,,,Viterbo,VT,Lazio
+IT0864A,background,urban,12.415,42.2892,EEA,,,,Civita Castellana,VT,Lazio
+IT0865A,background,urban,12.6533,41.5954,EEA,APRILIA 2,,,Aprilia,LT,Lazio
+IT0867A,traffic,urban,12.8578,42.4047,EEA,RIETI,,,Rieti,RI,Lazio
+IT0868A,traffic,urban,12.8933,41.4714,EEA,,,,Latina,LT,Lazio
+IT0869A,background,urban,12.913,41.464,EEA,LT TASSO,,,Latina,LT,Lazio
+IT0870A,background,urban,13.1498,41.7469,EEA,,,,Anagni,FR,Lazio
+IT0871A,traffic,urban,13.2656,41.6879,EEA,FERENTINO,,,Ferentino,FR,Lazio
+IT0872A,traffic,urban,13.3387,41.5716,EEA,CECCANO,,,Ceccano,FR,Lazio
+IT0883A,background,rural,11.3239,43.7892,EEA,,,,Firenze,FI,Toscana
+IT0884A,background,rural,11.909,42.1579,EEA,,,,Allumiere,RM,Lazio
+IT0885A,background,urban,11.8025,42.0916,EEA,,,,Civitavecchia,RM,Lazio
+IT0887A,traffic,suburban,12.7266,41.9956,EEA,GUIDONIA,,,Guidonia Montecelio,RM,Lazio
+IT0888A,background,suburban,13.0041,41.7304,EEA,COLLEFERRO OBERDAN,,,Colleferro,RM,Lazio
+IT0889A,industrial,suburban,13.0097,41.725,EEA,COLLEFERRO EUROPA,,,Colleferro,RM,Lazio
+IT0892A,background,urban,11.355,44.4833,EEA,GIARDINI MARGHERITA,,,Bologna,BO,Emilia-Romagna
+IT0895A,traffic,urban,12.1867,44.4286,EEA,ZALAMELLA,,,Ravenna,RA,Emilia-Romagna
+IT0897A,traffic,urban,14.2281,40.8444,EEA,,,,Napoli,NA,Campania
+IT0898A,traffic,urban,14.2513,40.8542,EEA,NA06 MUSEO NAZIONALE,,,Napoli,NA,Campania
+IT0903A,background,suburban,10.7339,44.5161,EEA,CASTELLARANO,,,Castellarano,RE,Emilia-Romagna
+IT0906A,traffic,urban,9.8706,46.1672,EEA,SONDRIO - VIA MAZZINI,,,Sondrio,SO,Lombardia
+IT0908A,background,urban,10.3725,46.4703,EEA,,,,Bormio,SO,Lombardia
+IT0912A,background,urban,9.1647,45.1939,EEA,,,,Pavia,PV,Lombardia
+IT0934A,traffic,urban,14.7894,41.1315,EEA,Via Mustilli,,,Benevento,BN,Campania
+IT0935A,traffic,urban,14.7822,40.9233,EEA,,,,Avellino,AV,Campania
+IT0936A,background,suburban,14.7856,40.9142,EEA,,,,Avellino,AV,Campania
+IT0937A,traffic,urban,14.7883,41.1233,EEA,,,,Benevento,BN,Campania
+IT0938A,traffic,urban,14.8083,40.6667,EEA,,,,Salerno,SA,Campania
+IT0940A,background,urban,10.6647,44.6908,EEA,S. LAZZARO,,,Reggio nell'Emilia,RE,Emilia-Romagna
+IT0945A,traffic,urban,11.1053,43.8747,EEA,PO-FERRUCCI,,,Prato,PO,Toscana
+IT0948A,background,urban,11.2492,43.7653,EEA,FI-BOBOLI,,,Firenze,FI,Toscana
+IT0950A,background,urban,11.8889,43.4611,EEA,AR-ACROPOLI,,,Arezzo,AR,Toscana
+IT0952A,background,rural,12.2663,41.8895,EEA,CASTEL DI GUIDO,,,Roma,RM,Lazio
+IT0953A,background,urban,12.5069,41.9329,EEA,VILLA ADA,,,Roma,RM,Lazio
+IT0956A,background,urban,12.5687,41.8577,EEA,CINECITTA,,,Roma,RM,Lazio
+IT0957A,background,suburban,12.6585,41.9295,EEA,TENUTA DEL CAVALIERE,,,Roma,RM,Lazio
+IT0963A,background,urban,12.2622,45.4992,EEA,VE - Parco Bissuola,ARPAV,500000156,Venezia,VE,Veneto
+IT0966A,background,urban,13.2406,46.0661,EEA,Udine - via Cairoli,,,Udine,UD,Friuli-Venezia Giulia
+IT0977A,background,rural-remote,6.9778,45.7292,EEA,,,,La Thuile,AO,Valle d'Aosta/Vallée d'Aoste
+IT0978A,traffic,suburban,7.0369,45.7575,EEA,,,,Morgex,AO,Valle d'Aosta/Vallée d'Aoste
+IT0979A,background,rural,7.2353,45.8158,EEA,,,,Etroubles,AO,Valle d'Aosta/Vallée d'Aoste
+IT0980A,background,suburban,7.2989,45.7303,EEA,,,,Aosta,AO,Valle d'Aosta/Vallée d'Aoste
+IT0983A,background,urban,7.3242,45.7358,EEA,AOSTA (PIAZZA PLOUVES),,,Aosta,AO,Valle d'Aosta/Vallée d'Aoste
+IT0988A,background,rural,7.7664,45.5966,EEA,DONNAS,,,Donnas,AO,Valle d'Aosta/Vallée d'Aoste
+IT0989A,background,rural,12.9621,42.5726,EEA,LEONESSA,,,Leonessa,RI,Lazio
+IT0991A,background,urban,13.3383,41.7273,EEA,,,,Alatri,FR,Lazio
+IT2013A,background,urban,13.349,41.6396,EEA,FROSINONE MAZZINI,,,Frosinone,FR,Lazio
+IT0992A,background,rural,13.6743,41.6692,EEA,FONTECHIARI,,,Fontechiari,FR,Lazio
+IT0997A,traffic,urban,9.6617,45.6957,EEA,BERGAMO - VIA GARIBALDI,,,Bergamo,BG,Lombardia
+IT1001A,traffic,urban,10.5122,43.8439,EEA,LU-MICHELETTO,,,Lucca,LU,Toscana
+IT1010A,traffic,urban,8.8925,45.4675,EEA,MAGENTA,,,Magenta,MI,Lombardia
+IT1011A,traffic,urban,12.6508,42.56,EEA,CARRARA,,,Terni,TR,Umbria
+IT1016A,traffic,urban,9.1981,45.4697,EEA,MILANO - SENATO,,,Milano,MI,Lombardia
+IT1026A,traffic,urban,8.9468,44.5694,EEA,,,,Busalla,GE,Liguria
+IT1029A,traffic,urban,11.7203,44.3556,EEA,DE AMICIS,,,Imola,BO,Emilia-Romagna
+IT1030A,background,urban,11.8706,44.2833,EEA,,,,Faenza,RA,Emilia-Romagna
+IT1034A,traffic,urban,9.1569,45.6608,EEA,MEDA,,,Meda,MB,Lombardia
+IT1037A,background,urban,11.1262,46.0629,EEA,TRENTO PSC,,,Trento,TN,Trentino-Alto Adige/Südtirol
+IT1041A,background,suburban,14.7775,40.6954,EEA,,,,Salerno,SA,Campania
+IT1043A,background,urban,12.5533,44.0625,EEA,MARECCHIA,,,Rimini,RN,Emilia-Romagna
+IT1044A,traffic,urban,12.5756,44.0522,EEA,FLAMINIA,,,Rimini,RN,Emilia-Romagna
+IT1048A,background,urban,12.0489,44.2192,EEA,PARCO RESISTENZA,,,Forlì,FC,Emilia-Romagna
+IT1065A,background,urban,11.7367,45.7608,EEA,Bassano del Grappa,ARPAV,500000106,Bassano del Grappa,VI,Veneto
+IT1071A,background,suburban,10.7717,43.7131,EEA,PI-SANTA-CROCE-COOP,,,Santa Croce sull'Arno,PI,Toscana
+IT1076A,background,suburban,13.3022,38.1205,EEA,PA - Boccadifalco,,,Palermo,PA,Sicilia
+IT1078A,traffic,urban,13.3503,38.111,EEA,PA - Indipendenza,,,Palermo,PA,Sicilia
+IT1079A,traffic,urban,13.3542,38.1244,EEA,,,,Palermo,PA,Sicilia
+IT1080A,traffic,urban,13.3656,38.1103,EEA,,,,Palermo,PA,Sicilia
+IT1081A,traffic,suburban,13.3917,38.0989,EEA,,,,Palermo,PA,Sicilia
+IT1082A,traffic,urban,13.3316,38.1517,EEA,PA - Belgio,,,Palermo,PA,Sicilia
+IT1090A,background,suburban,13.7875,45.6231,EEA,Trieste - via Carpineto,,,Trieste,TS,Friuli-Venezia Giulia
+IT1091A,industrial,suburban,13.7944,45.6186,EEA,,,,Trieste,TS,Friuli-Venezia Giulia
+IT1097A,background,suburban,12.5363,45.8987,EEA,Brugnera - via Villa Varda,,,Brugnera,PN,Friuli-Venezia Giulia
+IT1098A,traffic,urban,12.5994,45.8961,EEA,,,,Prata di Pordenone,PN,Friuli-Venezia Giulia
+IT1099A,traffic,urban,12.6581,45.9622,EEA,,,,Pordenone,PN,Friuli-Venezia Giulia
+IT1104A,traffic,urban,9.1469,45.1856,EEA,PAVIA - P.ZZA MINERVA,,,Pavia,PV,Lombardia
+IT1105A,traffic,urban,10.3367,44.7883,EEA,MONTEBELLO,,,Parma,PR,Emilia-Romagna
+IT1107A,traffic,suburban,12.4446,45.9659,EEA,,,,Caneva,PN,Friuli-Venezia Giulia
+IT1110A,background,urban,10.4017,43.7389,EEA,PI-PASSI,,,Pisa,PI,Toscana
+IT1112A,background,suburban,12.6186,45.9578,EEA,Porcia - via Correr,,,Porcia,PN,Friuli-Venezia Giulia
+IT1114A,background,suburban,7.0501,45.1391,EEA,,,,Susa,TO,Piemonte
+IT1120A,background,suburban,7.5496,45.0069,EEA,,,,Orbassano,TO,Piemonte
+IT1121A,background,rural,7.5602,45.1758,EEA,Druento - La Mandria,,,Druento,TO,Piemonte
+IT1125A,background,suburban,7.6362,44.9513,EEA,Vinovo - Volontari,,,Vinovo,TO,Piemonte
+IT1128A,background,suburban,7.658,45.1546,EEA,Borgaro T. - Caduti,,,Borgaro Torinese,TO,Piemonte
+IT1130A,traffic,urban,7.7782,45.1432,EEA,Settimo T. - Vivaldi,,,Settimo Torinese,TO,Piemonte
+IT1137A,traffic,urban,13.7722,45.6572,EEA,,,,Trieste,TS,Friuli-Venezia Giulia
+IT1143A,traffic,urban,8.4389,44.2725,EEA,VIA AURELIA - VIA FERRARIS - VADO L.,,,Vado Ligure,SV,Liguria
+IT1144A,industrial,suburban,8.4317,44.2871,EEA,MERCATO GENERALE - QUILIANO,,,Quiliano,SV,Liguria
+IT1145A,traffic,urban,8.4729,44.3127,EEA,Savona - Ricci,ARPAL,savonaricci,Savona,SV,Liguria
+IT1149A,background,suburban,10.8817,43.2478,EEA,PI-MONTECERBOLI,,,Pomarance,PI,Toscana
+IT1152A,background,suburban,10.8837,44.7994,EEA,REMESINA,,,Carpi,MO,Emilia-Romagna
+IT1153A,traffic,urban,10.0167,45.1328,EEA,CREMONA - P.ZZA CADORNA,,,Cremona,CR,Lombardia
+IT1159A,traffic,urban,11.3283,44.4997,EEA,PORTA SAN FELICE,,,Bologna,BO,Emilia-Romagna
+IT1163A,traffic,urban,11.4164,44.4722,EEA,SAN LAZZARO,,,San Lazzaro di Savena,BO,Emilia-Romagna
+IT1166A,industrial,urban,13.0111,46.4019,EEA,Tolmezzo - IFS,,,Tolmezzo,UD,Friuli-Venezia Giulia
+IT1168A,background,suburban,13.3934,45.9733,EEA,S.Giovanni al N. - Area sportiva,,,San Giovanni al Natisone,UD,Friuli-Venezia Giulia
+IT1170A,background,suburban,13.2253,46.035,EEA,Udine - S.Osvaldo,,,Udine,UD,Friuli-Venezia Giulia
+IT1172A,industrial,suburban,11.3872,45.4664,EEA,,,,Montebello Vicentino,VI,Veneto
+IT1174A,background,rural,8.9894,45.2828,EEA,,,,Motta Visconti,MI,Lombardia
+IT1176A,background,urban,12.5416,41.886,EEA,L.GO PERESTRELLO,,,Roma,RM,Lazio
+IT1177A,background,urban,11.5397,45.5606,EEA,VI - Quartiere Italia,ARPAV,500000099,Vicenza,VI,Veneto
+IT1178A,background,rural-nearcity,8.9459,44.5539,EEA,,,,Mignanego,GE,Liguria
+IT1179A,background,rural,11.9611,44.8397,EEA,GHERARDI,,,Jolanda di Savoia,FE,Emilia-Romagna
+IT1180A,background,urban,12.3661,43.1031,EEA,CORTONESE,,,Perugia,PG,Umbria
+IT1182A,traffic,urban,12.4419,43.0889,EEA,,,,Perugia,PG,Umbria
+IT1183A,traffic,urban,13.8307,41.4885,EEA,CASSINO,,,Cassino,FR,Lazio
+IT1184A,background,suburban,12.9466,41.5314,EEA,LATINA SCALO,,,Latina,LT,Lazio
+IT1186A,background,urban,10.245,43.8839,EEA,LU-VIAREGGIO,,,Viareggio,LU,Toscana
+IT1187A,background,urban,10.5739,43.8408,EEA,LU-CAPANNORI,,,Capannori,LU,Toscana
+IT1190A,background,urban,9.5664,46.1317,EEA,MORBEGNO,,,Morbegno,SO,Lombardia
+IT1191A,background,rural,10.958,46.0825,EEA,MONTE GAZA,,,Vallelaghi,TN,Trentino-Alto Adige/Südtirol
+IT1192A,industrial,suburban,8.2901,44.3653,EEA,,,,Carcare,SV,Liguria
+IT1193A,industrial,suburban,15.64,40.9841,EEA,MELFI,,,Melfi,PZ,Basilicata
+IT1200A,traffic,urban,13.3309,41.6243,EEA,FROSINONE SCALO,,,Frosinone,FR,Lazio
+IT1203A,background,suburban,8.8486,45.5467,EEA,,,,Arconate,MI,Lombardia
+IT1204A,background,urban,12.2256,44.42,EEA,CAORLE,,,Ravenna,RA,Emilia-Romagna
+IT1207A,traffic,urban,13.3442,38.1369,EEA,,,,Palermo,PA,Sicilia
+IT1208A,traffic,urban,14.1975,42.4519,EEA,PE - VIA SACCO,,,Pescara,PE,Abruzzo
+IT1212A,background,rural,12.3342,44.9508,EEA,,,,Porto Tolle,RO,Veneto
+IT1213A,background,urban,12.0619,45.0467,EEA,Adria,ARPAV,500000077,Adria,RO,Veneto
+IT1214A,background,urban,11.7911,45.0397,EEA,RO - Borsea,ARPAV,500000073,Rovigo,RO,Veneto
+IT1215A,traffic,urban,11.7833,45.0747,EEA,RO - Largo Martiri,ARPAV,500000079,Rovigo,RO,Veneto
+IT1220A,background,rural,8.4547,39.0806,EEA,,,,Sant'Antioco,CI,Sardegna
+IT1222A,background,urban,12.5917,45.6303,EEA,S.Dona' di Piave,ARPAV,500000149,San Donà di Piave,VE,Veneto
+IT1232A,industrial,suburban,8.2807,44.3824,EEA,,,,Cairo Montenotte,SV,Liguria
+IT1233A,background,rural-nearcity,8.2015,44.3905,EEA,,,,Cengio,SV,Liguria
+IT1243A,traffic,suburban,8.5514,40.7103,EEA,Sassari - Via Budapest,ARPAS,CENS12,Sassari,SS,Sardegna
+IT1246A,background,urban,8.1876,45.569,EEA,,,,Cossato,BI,Piemonte
+IT1247A,background,urban,8.0564,45.5588,EEA,Biella - Sturzo,,,Biella,BI,Piemonte
+IT1251A,traffic,urban,10.2319,45.5386,EEA,,,,Brescia,BS,Lombardia
+IT1259A,industrial,suburban,13.0667,46.2208,EEA,Osoppo - via Rivoli,,,Osoppo,UD,Friuli-Venezia Giulia
+IT1264A,traffic,urban,14.2131,42.4664,EEA,PE - VIA FIRENZE,,,Pescara,PE,Abruzzo
+IT1265A,background,urban,14.2225,42.4594,EEA,,,,Pescara,PE,Abruzzo
+IT1269A,industrial,suburban,9.0167,39.07,EEA,Sarroch - Via della Concordia,ARPAS,CENSA2,Sarroch,CA,Sardegna
+IT1270A,background,suburban,9.0122,39.0817,EEA,,,,Sarroch,CA,Sardegna
+IT1273A,background,suburban,8.39,39.2086,EEA,Portoscuso - Via Dante,ARPAS,CENPS4,Portoscuso,CI,Sardegna
+IT1277A,background,urban,9.6944,40.575,EEA,,,,Siniscola,NU,Sardegna
+IT1278A,background,suburban,8.9839,39.2383,EEA,,,,Assemini,CA,Sardegna
+IT1280A,background,urban,9.6806,39.9294,EEA,,,,Tortolì,OG,Sardegna
+IT1281A,traffic,urban,14.0547,37.4892,EEA,,,,Caltanissetta,CL,Sicilia
+IT1282A,traffic,urban,14.2278,37.0728,EEA,,,,Gela,CL,Sicilia
+IT1286A,traffic,urban,9.4856,45.3053,EEA,LODI Vignati,,,Lodi,LO,Lombardia
+IT1287A,traffic,urban,9.6983,45.1586,EEA,CODOGNO,,,Codogno,LO,Lombardia
+IT1288A,background,rural,9.5861,45.3086,EEA,,,,Abbadia Cerreto,LO,Lombardia
+IT1290A,traffic,urban,9.2828,45.3953,EEA,,,,San Giuliano Milanese,MI,Lombardia
+IT1294A,background,urban,8.7367,45.5258,EEA,TURBIGO,,,Turbigo,MI,Lombardia
+IT1307A,background,suburban,8.9414,39.3833,EEA,,,,Villasor,CA,Sardegna
+IT1309A,traffic,urban,9.5017,40.9283,EEA,,,,Olbia,OT,Sardegna
+IT1328A,background,urban,12.3081,45.8906,EEA,Conegliano,ARPAV,500000016,Conegliano,TV,Veneto
+IT1334A,traffic,urban,11.34,46.4955,EEA,BZ5 Bolzano,,,Bolzano/Bozen,BZ,Trentino-Alto Adige/Südtirol
+IT1335A,traffic,urban,11.1616,46.662,EEA,,,,Merano/Meran,BZ,Trentino-Alto Adige/Südtirol
+IT1336A,traffic,urban,10.9639,45.4453,EEA,VR- Borgo Milano,ARPAV,500000134,Verona,VR,Veneto
+IT1340A,traffic,urban,11.2861,45.4,EEA,S. Bonifacio,ARPAV,500000120,San Bonifacio,VR,Veneto
+IT1343A,background,suburban,10.9122,45.4625,EEA,,,,Verona,VR,Veneto
+IT1346A,traffic,urban,15.2853,37.0913,EEA,SR - Verga,,,Siracusa,SR,Sicilia
+IT1347A,industrial,suburban,8.3603,40.815,EEA,Porto Torres - Loc. Bivio Rosario,ARPAS,CENSS3,Porto Torres,SS,Sardegna
+IT1348A,traffic,urban,15.2853,37.0678,EEA,SR - Pantheon,,,Siracusa,SR,Sicilia
+IT1350A,traffic,urban,8.5536,40.7297,EEA,,,,Sassari,SS,Sardegna
+IT1361A,traffic,urban,13.0186,43.8397,EEA,VIA MONTEGRAPPA,,,Fano,PU,Marche
+IT1365A,background,urban,12.6236,42.5819,EEA,BORGO RIVO,,,Terni,TR,Umbria
+IT1375A,background,rural,9.0153,39.4436,EEA,,,,Nuraminis,CA,Sardegna
+IT1377A,background,urban,8.5947,39.9092,EEA,,,,Oristano,OR,Sardegna
+IT1378A,background,urban,8.5978,39.8989,EEA,,,,Oristano,OR,Sardegna
+IT1383A,industrial,suburban,8.3939,40.8319,EEA,Porto Torres - Loc. Ponte Colombo,ARPAS,CENSS4,Porto Torres,SS,Sardegna
+IT1385A,background,suburban,10.1775,45.8739,EEA,,,,Darfo Boario Terme,BS,Lombardia
+IT1388A,background,suburban,10.6919,45.4108,EEA,PONTI SUL MINCIO,,,Ponti sul Mincio,MN,Lombardia
+IT1392A,background,rural,11.2044,45.0514,EEA,,,,Borgocarbonara,MN,Lombardia
+IT1393A,industrial,suburban,10.8242,45.1572,EEA,,,,Mantova,MN,Lombardia
+IT1396A,industrial,suburban,8.3861,39.2086,EEA,,,,Portoscuso,CI,Sardegna
+IT1397A,industrial,suburban,8.9958,39.2269,EEA,Assemini - Loc. Macchiareddu - Dorsale consortile,ARPAS,CENAS8,Assemini,CA,Sardegna
+IT1402A,traffic,suburban,13.345,43.6489,EEA,,,,Montemarciano,AN,Marche
+IT1407A,industrial,suburban,9.0325,40.2372,EEA,Ottana - Loc. Sa Serra,ARPAS,CENOT3,Ottana,NU,Sardegna
+IT1409A,traffic,urban,10.4106,43.7139,EEA,PI-BORGHETTO,,,Pisa,PI,Toscana
+IT1411A,traffic,urban,14.0633,37.49,EEA,,,,Caltanissetta,CL,Sicilia
+IT1420A,industrial,suburban,14.4411,42.1417,EEA,ATESSA,,,Atessa,CH,Abruzzo
+IT1422A,traffic,urban,14.2111,42.4658,EEA,,,,Pescara,PE,Abruzzo
+IT1423A,background,urban,14.2347,42.4564,EEA,PE - TEATRO D'ANNUNZIO,,,Pescara,PE,Abruzzo
+IT1427A,background,urban,9.3289,40.3189,EEA,,,,Nuoro,NU,Sardegna
+IT1428A,background,urban,9.3217,40.3206,EEA,,,,Nuoro,NU,Sardegna
+IT1440A,background,suburban,15.2087,37.094,EEA,SR - Belvedere,,,Siracusa,SR,Sicilia
+IT1443A,traffic,urban,13.9911,37.4833,EEA,,,,San Cataldo,CL,Sicilia
+IT1449A,background,suburban,15.2714,38.1746,EEA,a2a - San Filippo del Mela,,,San Filippo del Mela,ME,Sicilia
+IT1451A,background,rural,11.6394,44.6622,EEA,SAN PIETRO CAPOFIUME,,,Molinella,BO,Emilia-Romagna
+IT1453A,background,urban,11.8419,45.3719,EEA,PD - Mandria,ARPAV,500000197,Padova,PD,Veneto
+IT1456A,traffic,urban,9.8321,44.1108,EEA,SAN CIPRIANO - LIBERTA - LA SPEZIA,,,La Spezia,SP,Liguria
+IT1457A,traffic,urban,9.8187,44.1016,EEA,AMENDOLA - LA SPEZIA,,,La Spezia,SP,Liguria
+IT1459A,background,suburban,8.8345,45.5829,EEA,BUSTO ARSIZIO - ACCAM,,,Busto Arsizio,VA,Lombardia
+IT1463A,background,suburban,9.6115,45.6206,EEA,OSIO SOTTO,,,Osio Sotto,BG,Lombardia
+IT1464A,background,rural,9.5564,45.4975,EEA,CASIRATE D'ADDA,,,Casirate d'Adda,BG,Lombardia
+IT1465A,background,suburban,10.2161,45.5069,EEA,,,,Brescia,BS,Lombardia
+IT1474A,background,rural,13.5447,45.8439,EEA,,,,Doberdò del Lago-Doberdob,GO,Friuli-Venezia Giulia
+IT1475A,industrial,suburban,13.7803,45.6242,EEA,Trieste - via Pitacco,,,Trieste,TS,Friuli-Venezia Giulia
+IT1476A,industrial,urban,13.7808,45.6303,EEA,,,,Trieste,TS,Friuli-Venezia Giulia
+IT1477A,industrial,suburban,13.7506,45.6086,EEA,,,,Muggia,TS,Friuli-Venezia Giulia
+IT1485A,traffic,suburban,14.36,41.07,EEA,,,,Caserta,CE,Campania
+IT1486A,background,urban,14.3447,41.0844,EEA,CE51 ISTITUTO MANZONI,,,Caserta,CE,Campania
+IT1487A,traffic,urban,14.3312,41.078,EEA,CE52 SCUOLA DE AMICIS,,,Caserta,CE,Campania
+IT1488A,traffic,suburban,14.3781,41.0459,EEA,CE54 SCUOLA SETTEMBRINI,,,Maddaloni,CE,Campania
+IT1491A,traffic,urban,14.2717,40.8536,EEA,NA07 ENTE FERROVIE,,,Napoli,NA,Campania
+IT1492A,traffic,urban,14.2542,40.8497,EEA,,,,Napoli,NA,Campania
+IT1493A,traffic,suburban,14.3411,40.8643,EEA,NA09 I.T.I.S. ARGINE,,,Napoli,NA,Campania
+IT1495A,traffic,urban,14.2755,40.8723,EEA,NA08 OSPEDALE NUOVO PELLEGRINI,,,Napoli,NA,Campania
+IT1496A,traffic,urban,14.2311,40.8494,EEA,,,,Napoli,NA,Campania
+IT1497A,background,urban,14.2545,40.8637,EEA,NA01 OSSERVATORIO ASTRONOMICO,,,Napoli,NA,Campania
+IT1504A,traffic,urban,14.7697,40.6839,EEA,SA22 Ospedale via Vernieri,,,Salerno,SA,Campania
+IT1509A,background,suburban,8.7861,45.4097,EEA,Cerano - Bagno,,,Cerano,NO,Piemonte
+IT1510A,background,urban,8.5655,45.9303,EEA,Verbania - Gabardi,,,Verbania,VB,Piemonte
+IT1518A,background,urban,8.6206,45.4383,EEA,,,,Novara,NO,Piemonte
+IT1519A,background,rural,8.1695,44.4122,EEA,Saliceto - Moizo,,,Saliceto,CN,Piemonte
+IT1523A,background,urban,8.2055,44.9089,EEA,Asti - D'Acquisto,,,Asti,AT,Piemonte
+IT1524A,background,urban,8.0333,44.7037,EEA,Alba - Tanaro,,,Alba,CN,Piemonte
+IT1529A,background,urban,7.5382,44.3818,EEA,Cuneo - Alpini,,,Cuneo,CN,Piemonte
+IT1532A,background,urban,8.2835,45.7132,EEA,Borgosesia - Tonella,,,Borgosesia,VC,Piemonte
+IT1533A,traffic,urban,8.4151,45.3284,EEA,Vercelli - Gastaldi,,,Vercelli,VC,Piemonte
+IT1535A,background,urban,11.3114,45.1836,EEA,Legnago,ARPAV,500000116,Legnago,VR,Veneto
+IT1536A,background,urban,9.8439,44.116,EEA,La Spezia - Maggiolina,ARPAL,laspeziamaggiolina,La Spezia,SP,Liguria
+IT1537A,background,urban,13.771,45.6501,EEA,,,,Trieste,TS,Friuli-Venezia Giulia
+IT1538A,background,urban,13.5289,45.81,EEA,,,,Monfalcone,GO,Friuli-Venezia Giulia
+IT1539A,background,rural,12.9317,46.5072,EEA,,,,Ravascletto,UD,Friuli-Venezia Giulia
+IT1540A,industrial,suburban,13.3064,43.5775,EEA,,,,Jesi,AN,Marche
+IT1541A,industrial,suburban,13.2189,43.5331,EEA,,,,Jesi,AN,Marche
+IT1542A,background,rural-nearcity,9.8502,44.1639,EEA,,,,Follo,SP,Liguria
+IT1544A,industrial,urban,9.8577,44.1067,EEA,La Spezia - Fossamastra,ARPAL,laspeziafossamastra,La Spezia,SP,Liguria
+IT1546A,industrial,suburban,9.839,44.0647,EEA,Porto Venere SP - Punta Pezzino,ARPAL,portoveneresppuntapezzino,Portovenere,SP,Liguria
+IT1547A,industrial,suburban,9.8657,44.1286,EEA,,,,La Spezia,SP,Liguria
+IT1548A,background,rural-nearcity,9.8977,44.1831,EEA,Bolano SP,ARPAL,bolanosp,Bolano,SP,Liguria
+IT1549A,background,suburban,8.8738,44.5186,EEA,Campomorone GE - Campora,ARPAL,campomoronegecampora,Campomorone,GE,Liguria
+IT1551A,background,urban,11.1928,43.7569,EEA,FI-SCANDICCI,,,Scandicci,FI,Toscana
+IT1552A,traffic,urban,13.3293,38.1217,EEA,PA - Di Blasi,,,Palermo,PA,Sicilia
+IT1553A,background,rural,11.0069,43.9161,EEA,PT-MONTALE,,,Montale,PT,Toscana
+IT1557A,background,urban,10.3217,43.52,EEA,LI-CAPPIELLO,,,Livorno,LI,Toscana
+IT1560A,traffic,urban,10.3297,43.5547,EEA,LI-CARDUCCI,,,Livorno,LI,Toscana
+IT1563A,industrial,suburban,13.2733,43.5381,EEA,,,,Jesi,AN,Marche
+IT1564A,traffic,urban,13.5147,43.6078,EEA,,,,Ancona,AN,Marche
+IT1566A,traffic,urban,15.2786,37.0758,EEA,SR - Teracati,,,Siracusa,SR,Sicilia
+IT1571A,background,urban,10.9053,43.9408,EEA,PT-SIGNORELLI,,,Pistoia,PT,Toscana
+IT1575A,industrial,suburban,8.4303,39.1772,EEA,Portoscuso - Paringianu,ARPAS,CENPS6,Portoscuso,CI,Sardegna
+IT1576A,background,suburban,8.3861,39.2033,EEA,Portoscuso - Via I Maggio,ARPAS,CENPS7,Portoscuso,CI,Sardegna
+IT1578A,background,suburban,12.9189,43.8933,EEA,VIA SCARPELLINI,,,Pesaro,PU,Marche
+IT1580A,traffic,urban,8.5102,44.3296,EEA,,,,Albisola Superiore,SV,Liguria
+IT1582A,background,urban,8.4452,45.1361,EEA,,,,Casale Monferrato,AL,Piemonte
+IT1583A,traffic,urban,15.7952,40.6492,EEA,POTENZA - VIALE FIRENZE,,,Potenza,PZ,Basilicata
+IT1585A,traffic,urban,15.7964,40.6279,EEA,POTENZA - VIALE UNICEF,,,Potenza,PZ,Basilicata
+IT1586A,industrial,suburban,15.8117,40.6254,EEA,POTENZA - C.DA ROSSELLINO,,,Potenza,PZ,Basilicata
+IT1587A,traffic,urban,13.6164,45.9369,EEA,,,,Gorizia,GO,Friuli-Venezia Giulia
+IT1588A,traffic,urban,8.8203,45.8169,EEA,VARESE - VIA COPELLI,,,Varese,VA,Lombardia
+IT1589A,traffic,urban,13.3217,43.6003,EEA,,,,Chiaravalle,AN,Marche
+IT1590A,background,urban,12.2386,45.6725,EEA,TV - Via Lancieri,ARPAV,500000021,Treviso,TV,Veneto
+IT1592A,traffic,urban,11.11,42.7625,EEA,GR-SONNINO,,,Grosseto,GR,Toscana
+IT1593A,background,urban,11.1192,42.7786,EEA,GR-URSS,,,Grosseto,GR,Toscana
+IT1594A,background,urban,12.2169,46.1414,EEA,BL - Parco Citta' di Bologna,ARPAV,500000068,Belluno,BL,Veneto
+IT1596A,background,rural,12.5103,45.8369,EEA,Mansue',ARPAV,500000020,Mansuè,TV,Veneto
+IT1598A,traffic,suburban,15.9094,41.6283,EEA,Manfredonia VIA DEI MANDORLI,,,Manfredonia,FG,Puglia
+IT1601A,background,rural,15.945,41.6653,EEA,Monte S. Angelo SUOLO CIUFFREDA,,,Monte Sant'Angelo,FG,Puglia
+IT1603A,traffic,urban,16.605,41.2003,EEA,molfetta VERDI,,,Molfetta,BA,Puglia
+IT1606A,traffic,urban,16.8881,41.1136,EEA,Caldarola,,,Bari,BA,Puglia
+IT1607A,traffic,suburban,17.1736,40.5261,EEA,,,,Statte,TA,Puglia
+IT1608A,industrial,suburban,17.2033,40.5625,EEA,,,,Statte,TA,Puglia
+IT1609A,industrial,suburban,17.2536,40.5211,EEA,Taranto CISI,,,Taranto,TA,Puglia
+IT1610A,background,urban,17.2253,40.4233,EEA,taranto SAN VITO,,,Taranto,TA,Puglia
+IT1611A,industrial,suburban,17.2258,40.4886,EEA,taranto MACHIAVELLI,,,Taranto,TA,Puglia
+IT1613A,traffic,urban,17.2633,40.4606,EEA,taranto ADIGE,,,Taranto,TA,Puglia
+IT1614A,background,urban,17.2839,40.4119,EEA,TALSANO,,,Taranto,TA,Puglia
+IT1617A,background,suburban,17.8464,40.4233,EEA,,,,San Pancrazio Salentino,BR,Puglia
+IT1618A,traffic,urban,17.9478,40.6342,EEA,Brindisi VIA TARANTO,,,Brindisi,BR,Puglia
+IT1619A,background,suburban,11.9058,46.0308,EEA,Area Feltrina,ARPAV,500000069,Feltre,BL,Veneto
+IT1621A,traffic,urban,16.8733,41.1233,EEA,CAVOUR,,,Bari,BA,Puglia
+IT1624A,background,urban,16.8597,41.1006,EEA,KENNEDY,,,Bari,BA,Puglia
+IT1644A,background,rural,10.4536,43.8689,EEA,,,,Lucca,LU,Toscana
+IT1646A,background,suburban,9.7139,45.082,EEA,SAN ROCCO AL PORTO,,,San Rocco al Porto,LO,Lombardia
+IT1647A,industrial,suburban,13.2203,43.5069,EEA,,,,Jesi,AN,Marche
+IT1648A,background,suburban,9.1258,45.7272,EEA,CANTU - VIA MEUCCI,,,Cantù,CO,Lombardia
+IT1650A,background,urban,9.0242,45.6269,EEA,SARONNO - SANTUARIO,,,Saronno,VA,Lombardia
+IT1651A,industrial,suburban,13.7878,45.6175,EEA,,,,Trieste,TS,Friuli-Venezia Giulia
+IT1654A,background,urban,11.0919,43.8728,EEA,PO-ROMA,,,Prato,PO,Toscana
+IT1657A,industrial,suburban,18.0056,40.4856,EEA,S. Pietro VERNOTICO,,,San Pietro Vernotico,BR,Puglia
+IT1658A,industrial,suburban,18.0536,40.4881,EEA,TORCHIAROLO,,,Torchiarolo,BR,Puglia
+IT1660A,industrial,suburban,17.2331,40.4944,EEA,Taranto ARCHIMEDE,,,Taranto,TA,Puglia
+IT1661A,traffic,suburban,9.9187,44.1547,EEA,,,,Santo Stefano di Magra,SP,Liguria
+IT1662A,background,suburban,9.7987,44.1236,EEA,La Spezia - Chiappa,ARPAL,laspeziachiappa,La Spezia,SP,Liguria
+IT1663A,background,suburban,17.8083,40.5656,EEA,Mesagne,,,Mesagne,BR,Puglia
+IT1664A,background,suburban,17.9645,40.4185,EEA,GUAGNANO - villa baldassarri,,,Guagnano,LE,Puglia
+IT1665A,background,rural,18.1161,40.4589,EEA,LECCE - S. M. Cerrate,,,Lecce,LE,Puglia
+IT1666A,background,suburban,18.0297,40.4044,EEA,Campi Salentina,,,Campi Salentina,LE,Puglia
+IT1670A,background,urban,12.2392,44.1392,EEA,FRANCHINI ANGELONI,,,Cesena,FC,Emilia-Romagna
+IT1672A,background,rural,10.4303,44.2997,EEA,FEBBIO,,,Villa Minozzo,RE,Emilia-Romagna
+IT1674A,industrial,suburban,15.8729,40.6439,EEA,,,,Potenza,PZ,Basilicata
+IT1676A,traffic,urban,8.6197,45.4403,EEA,Novara - Roma,,,Novara,NO,Piemonte
+IT1678A,traffic,suburban,11.6211,46.6792,EEA,,,,Velturno/Feldthurns,BZ,Trentino-Alto Adige/Südtirol
+IT1679A,background,suburban,17.4239,40.5378,EEA,,,,Grottaglie,TA,Puglia
+IT1680A,traffic,urban,17.3319,40.7008,EEA,Martina Franca,,,Martina Franca,TA,Puglia
+IT1681A,background,rural,11.9017,43.6603,EEA,AR-CASA-STABBI,,,Chitignano,AR,Toscana
+IT1684A,traffic,urban,13.7556,43.2636,EEA,,,,Porto Sant'Elpidio,FM,Marche
+IT1687A,background,suburban,18.0951,40.3463,EEA,ARNESANO - Riesci,,,Arnesano,LE,Puglia
+IT1691A,traffic,suburban,13.3086,38.1356,EEA,,,,Palermo,PA,Sicilia
+IT1692A,background,urban,9.2358,45.4783,EEA,MILANO PASCAL CITT� STUDI,,,Milano,MI,Lombardia
+IT1693A,industrial,suburban,13.5014,43.6144,EEA,,,,Ancona,AN,Marche
+IT1694A,traffic,urban,12.9094,43.3439,EEA,,,,Fabriano,AN,Marche
+IT1696A,background,suburban,11.3401,46.4348,EEA,,,,Laives/Leifers,BZ,Trentino-Alto Adige/Südtirol
+IT1698A,traffic,urban,8.9682,44.4049,EEA,Genova - Europa/Via San Martino,ARPAL,genovaeuropaviasanmartino,Genova,GE,Liguria
+IT1701A,traffic,suburban,17.9383,40.6381,EEA,brindisi VIA DEI MILLE,,,Brindisi,BR,Puglia
+IT1702A,background,suburban,17.9436,40.6508,EEA,brindisi VIA MAGELLANO,,,Brindisi,BR,Puglia
+IT1704A,industrial,suburban,17.9781,40.6203,EEA,,,,Brindisi,BR,Puglia
+IT1706A,traffic,urban,8.4773,44.3131,EEA,,,,Savona,SV,Liguria
+IT1709A,traffic,suburban,15.0611,37.4503,EEA,,,,Catania,CT,Sicilia
+IT1718A,traffic,urban,15.0972,37.5158,EEA,CT - Viale Vittorio Veneto,,,Catania,CT,Sicilia
+IT1721A,traffic,urban,15.0869,37.5258,EEA,,,,Catania,CT,Sicilia
+IT1724A,background,suburban,15.0467,37.4842,EEA,,,,Catania,CT,Sicilia
+IT1725A,background,urban,7.3426,45.7373,EEA,,,,Aosta,AO,Valle d'Aosta/Vallée d'Aoste
+IT1726A,background,rural,13.5825,37.6225,EEA,,,,Cammarata,AG,Sicilia
+IT1727A,industrial,rural,16.2037,39.7425,EEA,,,,Saracena,CS,Calabria
+IT1728A,background,urban,12.6517,42.5522,EEA,Le Grazie,,,Terni,TR,Umbria
+IT1729A,background,urban,13.4817,43.4825,EEA,,,,Osimo,AN,Marche
+IT1734A,background,suburban,9.3489,45.8408,EEA,VALMADRERA,,,Valmadrera,LC,Lombardia
+IT1735A,background,urban,9.0094,45.0003,EEA,VOGHERA - VIA POZZONI,,,Voghera,PV,Lombardia
+IT1736A,background,rural,8.915,45.0408,EEA,,,,Cornale e Bastida,PV,Lombardia
+IT1737A,background,urban,10.2194,45.5153,EEA,BRESCIA VILLAGGIO SERENO,,,Brescia,BS,Lombardia
+IT1739A,background,urban,10.0458,45.1422,EEA,CREMONA VIA FATEBENEFRATELLI,,,Cremona,CR,Lombardia
+IT1740A,industrial,rural,15.7227,41.0671,EEA,San Nicola di Melfi,,,Melfi,PZ,Basilicata
+IT1741A,industrial,rural,16.4962,40.4858,EEA,,,,Ferrandina,MT,Basilicata
+IT1742A,industrial,rural,15.9046,40.3141,EEA,,,,Viggiano,PZ,Basilicata
+IT1743A,background,urban,9.2744,45.5811,EEA,MONZA - VIA  MACHIAVELLI,,,Monza,MB,Lombardia
+IT1744A,industrial,suburban,16.5471,40.6867,EEA,,,,Matera,MT,Basilicata
+IT1745A,industrial,suburban,12.7133,42.7447,EEA,,,,Spoleto,PG,Umbria
+IT1746A,industrial,rural,8.875,45.1144,EEA,,,,Ferrera Erbognone,PV,Lombardia
+IT1751A,industrial,suburban,8.951,44.574,EEA,Busalla GE - Sarissola,ARPAL,busallagesarissola,Busalla,GE,Liguria
+IT1753A,traffic,urban,14.6633,41.5578,EEA,,,,Campobasso,CB,Molise
+IT1758A,background,rural,14.5619,36.7858,EEA,,,,Ragusa,RG,Sicilia
+IT1760A,traffic,urban,13.8447,37.3536,EEA,,,,Canicattì,AG,Sicilia
+IT1763A,industrial,suburban,13.5514,37.2992,EEA,,,,Agrigento,AG,Sicilia
+IT1764A,traffic,urban,13.5317,37.2886,EEA,,,,Porto Empedocle,AG,Sicilia
+IT1765A,background,urban,13.5336,37.2933,EEA,,,,Porto Empedocle,AG,Sicilia
+IT1766A,industrial,rural-nearcity,16.194,39.7138,EEA,Firmo,,,Firmo,CS,Calabria
+IT1771A,background,urban,10.9063,44.6506,EEA,PARCO FERRARI,,,Modena,MO,Emilia-Romagna
+IT1773A,background,rural-regional,12.9522,43.4681,EEA,Genga -Parco Gola della Rossa,,,Genga,AN,Marche
+IT1788A,background,suburban,7.878,45.4512,EEA,Ivrea - Liberazione,,,Ivrea,TO,Piemonte
+IT1790A,background,rural,12.3608,46.1625,EEA,Pieve d'Alpago,ARPAV,500015004,Alpago,BL,Veneto
+IT1791A,background,rural,11.5692,45.8483,EEA,,,,Asiago,VI,Veneto
+IT1792A,traffic,urban,9.5033,45.5281,EEA,CASSANO VIA MILANO,,,Cassano d'Adda,MI,Lombardia
+IT1794A,background,urban,15.3101,38.2056,EEA,Pace del Mela,,,Pace del Mela,ME,Sicilia
+IT1795A,background,suburban,13.4286,43.285,EEA,Macerata COLLEVARIO,,,Macerata,MC,Marche
+IT1796A,background,rural,13.6747,43.3356,EEA,Civitanova IPPODROMO S. MARONE,,,Civitanova Marche,MC,Marche
+IT1798A,background,urban,14.6747,41.5542,EEA,,,,Campobasso,CB,Molise
+IT1799A,background,urban,14.6728,41.5669,EEA,,,,Campobasso,CB,Molise
+IT1800A,traffic,urban,14.9936,42.0011,EEA,TERMOLI1,,,Termoli,CB,Molise
+IT1801A,background,urban,14.9933,41.9981,EEA,,,,Termoli,CB,Molise
+IT1802A,traffic,urban,14.2336,41.5972,EEA,,,,Isernia,IS,Molise
+IT1804A,traffic,urban,14.0472,41.4842,EEA,VENAFRO1,,,Venafro,IS,Molise
+IT1806A,background,rural,14.5256,41.4189,EEA,,,,Guardiaregia,CB,Molise
+IT1812A,background,rural,9.4969,45.9131,EEA,MOGGIO,,,Moggio,LC,Lombardia
+IT1815A,industrial,suburban,13.6303,43.4411,EEA,,,,Loreto,AN,Marche
+IT1817A,traffic,suburban,17.2903,40.9567,EEA,MONOPOLI,,,Monopoli,BA,Puglia
+IT1818A,traffic,suburban,16.5603,40.8278,EEA,ALTAMURA,,,Altamura,BA,Puglia
+IT1819A,background,urban,10.0972,44.0783,EEA,MS-COLOMBAROTTO,,,Carrara,MS,Toscana
+IT1822A,traffic,urban,16.2917,41.2317,EEA,ANDRIA,,,Andria,BT,Puglia
+IT1823A,background,suburban,16.9197,40.9533,EEA,CASAMASSIMA,,,Casamassima,BA,Puglia
+IT1826A,background,urban,9.3958,45.8494,EEA,LECCO VIA SORA,,,Lecco,LC,Lombardia
+IT1827A,background,urban,13.5086,43.6117,EEA,Ancona Cittadella,,,Ancona,AN,Marche
+IT1829A,traffic,urban,15.5529,38.1983,EEA,ME - Boccetta,,,Messina,ME,Sicilia
+IT1830A,background,urban,8.6232,44.9203,EEA,Alessandria - Volta,,,Alessandria,AL,Piemonte
+IT1833A,industrial,urban,11.2933,45.5364,EEA,,,,Chiampo,VI,Veneto
+IT1834A,traffic,urban,12.5489,41.9103,EEA,TIBURTINA,,,Roma,RM,Lazio
+IT1835A,background,urban,12.5337,41.9477,EEA,,,,Roma,RM,Lazio
+IT1836A,background,urban,12.4476,41.9064,EEA,,,,Roma,RM,Lazio
+IT1837A,traffic,urban,12.4696,41.864,EEA,FERMI,,,Roma,RM,Lazio
+IT1838A,traffic,urban,11.5342,45.5458,EEA,VI - S. Felice,ARPAV,500015645,Vicenza,VI,Veneto
+IT1841A,traffic,urban,12.607,41.7979,EEA,CIAMPINO,,,Ciampino,RM,Lazio
+IT1842A,background,rural-regional,13.3367,42.9006,EEA,MONTEMONACO,,,Montemonaco,AP,Marche
+IT1843A,background,urban,13.6194,42.8486,EEA,MONTICELLI,,,Ascoli Piceno,AP,Marche
+IT1846A,background,urban,13.5828,37.3203,EEA,,,,Agrigento,AG,Sicilia
+IT1847A,traffic,suburban,6.8359,45.0348,EEA,Oulx - Roma,,,Oulx,TO,Piemonte
+IT1848A,background,rural,11.0378,45.59,EEA,Boscochiesanuova,ARPAV,500015821,Bosco Chiesanuova,VR,Veneto
+IT1850A,traffic,urban,8.9014,44.4627,EEA,Genova - Bolzaneto,ARPAL,genovabolzaneto,Genova,GE,Liguria
+IT1852A,background,suburban,11.2271,46.2673,EEA,,,,Cortina sulla strada del vino/Kurtinig an der Weinstraße,BZ,Trentino-Alto Adige/Südtirol
+IT1853A,traffic,suburban,12.4961,45.9492,EEA,,,,Sacile,PN,Friuli-Venezia Giulia
+IT1856A,background,urban,13.3831,42.3642,EEA,AQ - Amiternum,,,L'Aquila,AQ,Abruzzo
+IT1857A,traffic,urban,13.7094,42.6572,EEA,TE - Porta Madonna,,,Teramo,TE,Abruzzo
+IT1859A,traffic,urban,11.1102,46.1043,EEA,TRENTO VBZ,,,Trento,TN,Trentino-Alto Adige/Südtirol
+IT1860A,background,urban,12.7372,42.7397,EEA,,,,Spoleto,PG,Umbria
+IT1862A,traffic,urban,12.2183,45.4903,EEA,VE - Via Tagliamento,ARPAV,500021732,Venezia,VE,Veneto
+IT1863A,background,rural,14.2089,41.7594,EEA,,,,Vastogirardi,IS,Molise
+IT1865A,background,rural,11.0708,44.9969,EEA,SCHIVENOGLIA,,,Schivenoglia,MN,Lombardia
+IT1868A,background,urban,10.7956,45.1606,EEA,MANTOVA SANT'AGNESE,,,Mantova,MN,Lombardia
+IT1869A,traffic,urban,10.7819,45.1644,EEA,MANTOVA - piazza GRAMSCI,,,Mantova,MN,Lombardia
+IT1870A,background,rural,11.6431,45.29,EEA,Parco Colli Euganei,ARPAV,500021975,Cinto Euganeo,PD,Veneto
+IT1871A,industrial,suburban,11.6658,45.2267,EEA,Este,ARPAV,500021960,Este,PD,Veneto
+IT1873A,background,urban,8.75,45.6167,EEA,FERNO,,,Ferno,VA,Lombardia
+IT1874A,industrial,urban,8.7547,45.2811,EEA,PARONA,,,Parona,PV,Lombardia
+IT1876A,background,suburban,9.4667,45.6833,EEA,CALUSCO,,,Calusco d'Adda,BG,Lombardia
+IT1877A,background,urban,7.6259,45.0419,EEA,Torino - Rubino,,,Torino,TO,Piemonte
+IT1878A,background,suburban,8.4024,45.3189,EEA,Vercelli - CONI,,,Vercelli,VC,Piemonte
+IT1880A,traffic,urban,11.8906,45.4333,EEA,PD - Arcella,ARPAV,500021785,Padova,PD,Veneto
+IT1882A,traffic,urban,7.7727,43.8141,EEA,Sanremo IM - Battisti,ARPAL,sanremoimbattisti,Sanremo,IM,Liguria
+IT1883A,background,urban,8.4854,44.3154,EEA,Savona - Varaldo,ARPAL,savonavaraldo,Savona,SV,Liguria
+IT1884A,traffic,urban,8.9501,44.4031,EEA,Genova - Buenos Aires,ARPAL,genovabuenosaires,Genova,GE,Liguria
+IT1886A,traffic,urban,9.8159,44.1101,EEA,,,,La Spezia,SP,Liguria
+IT1887A,traffic,urban,8.9119,44.4139,EEA,Genova - Buozzi,ARPAL,genovabuozzi,Genova,GE,Liguria
+IT1888A,background,urban,13.1186,38.0502,EEA,Partinico,,,Partinico,PA,Sicilia
+IT1889A,background,urban,13.688,37.9779,EEA,Termini Imerese,,,Termini Imerese,PA,Sicilia
+IT1890A,background,urban,14.2815,37.5641,EEA,Enna,,,Enna,EN,Sicilia
+IT1894A,background,rural-regional,13.7847,42.9922,EEA,RIPATRANSONE,,,Ripatransone,AP,Marche
+IT1895A,industrial,rural,16.5484,40.4204,EEA,,,,Pisticci,MT,Basilicata
+IT1897A,industrial,urban,15.7876,41.046,EEA,Lavello,,,Lavello,PZ,Basilicata
+IT1898A,background,urban,12.5469,38.0124,EEA,,,,Trapani,TP,Sicilia
+IT1899A,background,urban,15.0108,37.5157,EEA,,,,Misterbianco,CT,Sicilia
+IT1900A,traffic,urban,12.7078,42.9517,EEA,,,,Foligno,PG,Umbria
+IT1901A,traffic,urban,12.5764,43.3528,EEA,,,,Gubbio,PG,Umbria
+IT1902A,background,rural,12.4681,43.0669,EEA,BRUFA,,,Torgiano,PG,Umbria
+IT1903A,traffic,urban,8.1975,44.8942,EEA,Asti - Baussano,,,Asti,AT,Piemonte
+IT1904A,background,rural,9.0524,44.7633,EEA,Dernice - Costa,,,Dernice,AL,Piemonte
+IT1905A,background,urban,11.5219,45.5319,EEA,VI - Ferrovieri,ARPAV,500022715,Vicenza,VI,Veneto
+IT1906A,background,urban,12.4754,41.894,EEA,ARENULA,,,Roma,RM,Lazio
+IT1908A,background,suburban,12.4025,44.0958,EEA,SAVIGNANO,,,Savignano sul Rubicone,FC,Emilia-Romagna
+IT1910A,background,suburban,10.3708,44.9261,EEA,SARAGAT,,,Colorno,PR,Emilia-Romagna
+IT1911A,background,rural,10.2889,44.6575,EEA,BADIA,,,Langhirano,PR,Emilia-Romagna
+IT1914A,background,rural,10.6639,44.8731,EEA,SAN ROCCO,,,Guastalla,RE,Emilia-Romagna
+IT1915A,background,rural,12.6275,43.9328,EEA,,,,San Clemente,RN,Emilia-Romagna
+IT1916A,background,suburban,12.42,44.0131,EEA,VERUCCHIO,,,Verucchio,RN,Emilia-Romagna
+IT1917A,background,suburban,11.2997,44.7383,EEA,CENTO,,,Cento,FE,Emilia-Romagna
+IT1918A,background,urban,11.6497,44.825,EEA,VILLA FULVIA,,,Ferrara,FE,Emilia-Romagna
+IT1919A,background,rural,11.9422,44.7417,EEA,,,,Ostellato,FE,Emilia-Romagna
+IT1920A,traffic,urban,10.8189,44.5412,EEA,SAN FRANCESCO,,,Fiorano Modenese,MO,Emilia-Romagna
+IT1921A,background,rural,11.178,44.9278,EEA,GAVELLO,,,Mirandola,MO,Emilia-Romagna
+IT1923A,traffic,urban,9.6933,45.0489,EEA,GIORDANI FARNESE,,,Piacenza,PC,Emilia-Romagna
+IT1924A,background,rural,10.0192,44.9894,EEA,,,,Besenzone,PC,Emilia-Romagna
+IT1926A,industrial,suburban,13.7131,42.8578,EEA,,,,Ascoli Piceno,AP,Marche
+IT1927A,background,rural,11.9814,44.5265,EEA,,,,Alfonsine,RA,Emilia-Romagna
+IT1928A,background,suburban,12.3322,44.2839,EEA,DELTA CERVIA,,,Cervia,RA,Emilia-Romagna
+IT1930A,background,rural,11.1134,46.1968,EEA,,,,Mezzolombardo,TN,Trentino-Alto Adige/Südtirol
+IT1931A,traffic,suburban,10.9704,45.7422,EEA,,,,Avio,TN,Trentino-Alto Adige/Südtirol
+IT1932A,traffic,urban,18.1731,40.3644,EEA,GARIGLIANO,,,Lecce,LE,Puglia
+IT1934A,traffic,urban,12.2208,45.4756,EEA,VE - Via Beccaria,ARPAV,500021765,Venezia,VE,Veneto
+IT1936A,industrial,suburban,12.2056,45.4383,EEA,VE - Malcontenta,ARPAV,500023627,Venezia,VE,Veneto
+IT1938A,background,urban,16.2452,39.3134,EEA,,,,Cosenza,CS,Calabria
+IT1940A,background,urban,16.2552,38.2298,EEA,Locri,,,Locri,RC,Calabria
+IT1942A,background,rural,11.0942,42.6706,EEA,,,,Grosseto,GR,Toscana
+IT1943A,traffic,urban,9.3236,44.3149,EEA,,,,Chiavari,GE,Liguria
+IT1944A,background,suburban,8.6431,44.3914,EEA,,,,Cogoleto,GE,Liguria
+IT1947A,background,urban,9.0089,39.0667,EEA,Sarroch - Via Rossini,ARPAS,CENSA3,Sarroch,CA,Sardegna
+IT1948A,background,rural,8.3103,44.808,EEA,Vinchio - San Michele,,,Vinchio,AT,Piemonte
+IT1953A,industrial,suburban,18.1736,40.1681,EEA,,,,Galatina,LE,Puglia
+IT1961A,background,rural,8.2559,46.3148,EEA,,,,Baceno,VB,Piemonte
+IT1962A,background,urban,14.0333,41.4789,EEA,,,,Venafro,IS,Molise
+IT1963A,background,rural,7.2454,45.4302,EEA,Ceresole Reale - Diga,,,Ceresole Reale,TO,Piemonte
+IT1964A,background,rural,9.6669,45.235,EEA,BERTONICO,,,Bertonico,LO,Lombardia
+IT1965A,background,urban,9.4953,45.3028,EEA,LODI S.ALBERTO,,,Lodi,LO,Lombardia
+IT1967A,background,urban,9.8803,46.1686,EEA,SONDRIO - VIA PARIBELLI,,,Sondrio,SO,Lombardia
+IT1975A,background,urban,9.6692,45.0383,EEA,PARCO MONTECUCCO,,,Piacenza,PC,Emilia-Romagna
+IT1976A,industrial,suburban,7.3231,45.7331,EEA,,,,Aosta,AO,Valle d'Aosta/Vallée d'Aoste
+IT1977A,traffic,urban,14.1483,42.5175,EEA,MONTESILVANO,,,Montesilvano,PE,Abruzzo
+IT1981A,traffic,suburban,14.1383,42.5214,EEA,,,,Città Sant'Angelo,PE,Abruzzo
+IT1989A,traffic,urban,15.6452,38.1059,EEA,Piazza Castello,,,Reggio di Calabria,RC,Calabria
+IT1992A,background,urban,8.5414,39.3111,EEA,,,,Iglesias,CI,Sardegna
+IT1993A,background,urban,9.1364,39.2606,EEA,Monserrato - Via Sant’Angelo,ARPAS,CENMO1,Monserrato,CA,Sardegna
+IT1994A,background,urban,8.7942,39.5467,EEA,,,,San Gavino Monreale,VS,Sardegna
+IT1996A,background,rural-nearcity,8.7731,40.2564,EEA,Macomer - Via Caria,ARPAS,CENMA1,Macomer,NU,Sardegna
+IT1997A,background,suburban,15.2491,38.1906,EEA,Milazzo - Termica,,,Milazzo,ME,Sicilia
+IT1998A,background,suburban,8.4325,39.2242,EEA,,,,Gonnesa,CI,Sardegna
+IT1999A,industrial,urban,8.8303,44.4275,EEA,Genova - Villa Chiesa,ARPAL,genovavillachiesa,Genova,GE,Liguria
+IT2001A,traffic,urban,7.8431,44.7061,EEA,Bra - Madonna Fiori,,,Bra,CN,Piemonte
+IT2003A,background,urban,16.2861,41.3167,EEA,stadio casardi,,,Barletta,BT,Puglia
+IT2004A,traffic,urban,12.3747,43.1044,EEA,FONTIVEGGE1,,,Perugia,PG,Umbria
+IT2005A,background,suburban,9.4917,40.9275,EEA,,,,Olbia,OT,Sardegna
+IT2006A,background,suburban,8.5214,39.1656,EEA,Carbonia - Via Brigata Sassari,ARPAS,CENCB2,Carbonia,CI,Sardegna
+IT2007A,background,urban,9.2228,45.8094,EEA,,,,Erba,CO,Lombardia
+IT2008A,background,urban,8.6053,39.8853,EEA,S. Giusta - Via Pauli Figu,ARPAS,CESGI1,Santa Giusta,OR,Sardegna
+IT2009A,background,urban,8.5761,40.7244,EEA,Sassari - Via De Carolis,ARPAS,CENS16,Sassari,SS,Sardegna
+IT2010A,background,urban,8.4053,40.8314,EEA,,,,Porto Torres,SS,Sardegna
+IT2011A,background,rural-remote,9.2164,39.8425,EEA,Seulo - Seulo - Complesso Forestale di Nusaunu,ARPAS,CENSE0,Seulo,NU,Sardegna
+IT2012A,background,suburban,12.3456,41.8748,EEA,MALAGROTTA,,,Roma,RM,Lazio
+IT2014A,background,rural,9.2861,46.0158,EEA,,,,Perledo,LC,Lombardia
+IT2018A,traffic,suburban,17.5875,40.5275,EEA,Filzi,,,Francavilla Fontana,BR,Puglia
+IT2019A,background,urban,15.5478,41.4539,EEA,Rosati,,,Foggia,FG,Puglia
+IT2021A,traffic,urban,17.1158,40.5919,EEA,,,,Massafra,TA,Puglia
+IT2022A,background,rural-regional,9.1849,44.5647,EEA,Propata GE,ARPAL,propatage,Propata,GE,Liguria
+IT2023A,background,rural,11.8764,42.7366,EEA,ACQUAPENDENTE,,,Acquapendente,VT,Lazio
+IT2026A,industrial,suburban,16.0702,38.3999,EEA,Polistena,,,Polistena,RC,Calabria
+IT2027A,background,rural,12.2247,43.9275,EEA,SAVIGNANO DI RIGO,,,Sogliano al Rubicone,FC,Emilia-Romagna
+IT2028A,background,urban,15.6388,38.105,EEA,Villa Comunale,,,Reggio di Calabria,RC,Calabria
+IT2029A,background,urban,7.7743,43.82,EEA,,,,Sanremo,IM,Liguria
+IT2030A,background,suburban,14.2971,37.0559,EEA,Gela - Ex Autoparco,,,Gela,CL,Sicilia
+IT2031A,background,urban,17.1142,39.0681,EEA,Gioacchino da Fiore (via),,,Crotone,KR,Calabria
+IT2032A,background,urban,11.1419,43.4728,EEA,SI-POGGIBONSI,,,Poggibonsi,SI,Toscana
+IT2033A,background,suburban,14.734,36.9171,EEA,RG - Campo Atletica,,,Ragusa,RG,Sicilia
+IT2036A,background,urban,14.7145,36.9263,EEA,RG - Villa Archimede,,,Ragusa,RG,Sicilia
+IT2038A,traffic,urban,8.2054,44.0526,EEA,,,,Albenga,SV,Liguria
+IT2039A,traffic,urban,9.2226,44.3517,EEA,Rapallo GE - Macera,ARPAL,rapallogemacera,Rapallo,GE,Liguria
+IT2040A,background,urban,9.1881,39.2328,EEA,Quartu S.E. - Via Perdalonga,ARPAS,CENQU1,Quartu Sant'Elena,CA,Sardegna
+IT2044A,traffic,urban,18.1767,40.3519,EEA,LIBERTINI,,,Lecce,LE,Puglia
+IT2049A,background,urban,9.0114,39.2864,EEA,Assemini - Via Sicilia,ARPAS,CENAS9,Assemini,CA,Sardegna
+IT2051A,background,suburban,16.8658,41.0769,EEA,Carbonara,,,Bari,BA,Puglia
+IT2052A,background,urban,15.0811,37.5293,EEA,CT - Parco Gioeni,,,Catania,CT,Sicilia
+IT2054A,background,suburban,14.5614,36.7858,EEA,,,,Ragusa,RG,Sicilia
+IT2055A,background,urban,8.5692,40.7167,EEA,,,,Sassari,SS,Sardegna
+IT2056A,traffic,urban,9.115,39.2358,EEA,Cagliari - Via Cadello,ARPAS,CENCA1,Cagliari,CA,Sardegna
+IT2058A,background,suburban,16.8453,41.1347,EEA,CUS,,,Bari,BA,Puglia
+IT2059A,background,urban,8.3247,40.5533,EEA,Alghero - Via Matteotti,ARPAS,CEALG1,Alghero,SS,Sardegna
+IT2060A,background,rural,8.2753,40.8092,EEA,,,,Sassari,SS,Sardegna
+IT2061A,background,suburban,12.6364,43.7306,EEA,URBINO - LOC.PIANSEVERO - Via Neruda,,,Urbino,PU,Marche
+IT2062A,background,urban,9.6147,45.6439,EEA,DALMiNE - Via Verdi,,,Dalmine,BG,Lombardia
+IT2063A,industrial,rural,9.9403,45.1483,EEA,SPINADESCO,,,Spinadesco,CR,Lombardia
+IT2064A,industrial,suburban,12.6117,43.2739,EEA,Ghigiano,,,Gubbio,PG,Umbria
+IT2066A,industrial,suburban,12.5572,43.3583,EEA,Leonardo da Vinci,,,Gubbio,PG,Umbria
+IT2067A,industrial,suburban,12.6186,43.3178,EEA,Padule,,,Gubbio,PG,Umbria
+IT2068A,industrial,suburban,12.6664,42.7433,EEA,S. Martino in Trignano,,,Spoleto,PG,Umbria
+IT2070A,industrial,urban,11.94,45.3775,EEA,PD - Granze,ARPAV,500000200,Padova,PD,Veneto
+IT2071A,background,rural,11.9022,45.6003,EEA,Alta Padovana,ARPAV,500022612,Santa Giustina in Colle,PD,Veneto
+IT2072A,background,rural,11.5533,45.1039,EEA,Badia Polesine,ARPAV,500000082,Badia Polesine,RO,Veneto
+IT2073A,background,urban,10.7914,44.5394,EEA,PARCO EDILCARANI,,,Sassuolo,MO,Emilia-Romagna
+IT2074A,background,rural,9.3669,44.7347,EEA,,,,Corte Brugnatella,PC,Emilia-Romagna
+IT2075A,background,suburban,11.2861,44.5,EEA,VIA CHIARINI,,,Bologna,BO,Emilia-Romagna
+IT2076A,background,rural,12.6483,43.8439,EEA,,,,Mondaino,RN,Emilia-Romagna
+IT2077A,traffic,urban,12.2439,45.4994,EEA,,,,Venezia,VE,Veneto
+IT2078A,industrial,rural-nearcity,16.6692,38.8705,EEA,Pietropaolo,,,Simeri Crichi,CZ,Calabria
+IT2079A,background,urban,8.8458,45.3044,EEA,VIGEVANO - VIA VALLETTA,,,Vigevano,PV,Lombardia
+IT2086A,traffic,urban,16.2433,39.3389,EEA,Università,,,Rende,CS,Calabria
+IT2087A,background,suburban,16.2952,38.9596,EEA,Municipio,,,Lamezia Terme,CZ,Calabria
+IT2088A,traffic,urban,17.1229,39.0797,EEA,Tribunale,,,Crotone,KR,Calabria
+IT2089A,background,urban,16.5793,38.9183,EEA,Parco della biodiversità mediterranea,,,Catanzaro,CZ,Calabria
+IT2090A,industrial,rural-nearcity,16.5468,39.6518,EEA,,,,Corigliano-Rossano,CS,Calabria
+IT2091A,traffic,urban,16.6083,38.869,EEA,Santa Maria,,,Catanzaro,CZ,Calabria
+IT2092A,traffic,urban,16.0983,38.6758,EEA,Via Argentaria,,,Vibo Valentia,VV,Calabria
+IT2093A,background,urban,16.0802,38.6646,EEA,Parco Urbano,,,Vibo Valentia,VV,Calabria
+IT2094A,background,rural-regional,16.2345,38.3909,EEA,Mammola,,,Mammola,RC,Calabria
+IT2095A,background,rural,10.0692,45.1095,EEA,,,,Cremona,CR,Lombardia
+IT2096A,background,urban,11.342,46.4992,EEA,,,,Bolzano/Bozen,BZ,Trentino-Alto Adige/Südtirol
+IT2097A,background,rural,10.9261,44.15,EEA,CASTELLUCCIO,,,Alto Reno Terme,BO,Emilia-Romagna
+IT2098A,background,suburban,9.2761,45.6022,EEA,MONZA PARCO,,,Monza,MB,Lombardia
+IT2099A,background,rural,12.5661,42.8047,EEA,M Martani,,,Giano dell'Umbria,PG,Umbria
+IT2100A,background,suburban,12.2058,43.1331,EEA,,,,Magione,PG,Umbria
+IT2101A,background,suburban,7.8375,45.0028,EEA,Chieri - Bersezio,,,Chieri,TO,Piemonte
+IT2102A,traffic,urban,8.4157,45.8988,EEA,Omegna - Crusinallo,,,Omegna,VB,Piemonte
+IT2104A,background,suburban,8.1598,45.6642,EEA,Trivero - Ronco,,,Valdilana,BI,Piemonte
+IT2105A,background,urban,12.2458,43.4569,EEA,C Castello,,,Città di Castello,PG,Umbria
+IT2107A,industrial,suburban,8.2838,44.3832,EEA,LOCALITA' MAZZUCCA - CAIRO MONTENOTTE,,,Cairo Montenotte,SV,Liguria
+IT2108A,industrial,suburban,8.2987,44.3749,EEA,Cairo M. SV - Bragno,ARPAL,cairomsvbragno,Cairo Montenotte,SV,Liguria
+IT2109A,background,urban,12.4197,42.5519,EEA,,,,Amelia,TR,Umbria
+IT2110A,background,urban,16.3868,39.4896,EEA,Acri,,,Acri,CS,Calabria
+IT2111A,traffic,urban,16.2315,39.075,EEA,Martirano Lombardo,,,Martirano Lombardo,CZ,Calabria
+IT2112A,background,suburban,17.0103,39.1875,EEA,Rocca di Neto,,,Rocca di Neto,KR,Calabria
+IT2113A,background,suburban,12.1367,42.7372,EEA,Ciconia2,,,Orvieto,TR,Umbria
+IT2114A,industrial,suburban,12.5469,43.3675,EEA,Semonte Alta,,,Gubbio,PG,Umbria
+IT2115A,background,suburban,12.9259,45.8569,EEA,,,,Morsano al Tagliamento,PN,Friuli-Venezia Giulia
+IT2116A,traffic,rural,8.0434,45.2948,EEA,Cigliano-Autostrada,,,Cigliano,VC,Piemonte
+IT2117A,background,suburban,7.7116,45.1763,EEA,Leinì (ACEA) - Grande Torino,,,Leini,TO,Piemonte
+IT2118A,traffic,urban,7.8146,44.4018,EEA,Mondovì Aragno,,,Mondovì,CN,Piemonte
+IT2119A,background,rural,7.4262,44.7197,EEA,,,,Revello,CN,Piemonte
+IT2121A,traffic,urban,8.4584,45.6894,EEA,Borgomanero - Molli,,,Borgomanero,NO,Piemonte
+IT2128A,background,suburban,8.2921,46.1276,EEA,Domodossola - Curotti,,,Domodossola,VB,Piemonte
+IT2129A,industrial,urban,13.5221,45.8052,EEA,Monfalcone - via Natisone,,,Monfalcone,GO,Friuli-Venezia Giulia
+IT2130A,industrial,rural,13.5431,45.843,EEA,,,,Doberdò del Lago-Doberdob,GO,Friuli-Venezia Giulia
+IT2131A,background,rural,13.4864,45.7316,EEA,Fossalon - via Eraclea,,,Grado,GO,Friuli-Venezia Giulia
+IT2132A,background,rural,13.5011,45.8364,EEA,Vermegliano - via Mostegane,,,Ronchi dei Legionari,GO,Friuli-Venezia Giulia
+IT2133A,industrial,rural,13.4233,45.7994,EEA,Fiumicello - via Brancolo,,,Fiumicello Villa Vicentina,UD,Friuli-Venezia Giulia
+IT2134A,background,suburban,12.5219,42.5342,EEA,Narni Scalo,,,Narni,TR,Umbria
+IT2137A,background,suburban,17.9547,40.6314,EEA,PERRINO,,,Brindisi,BR,Puglia
+IT2139A,industrial,suburban,17.9606,40.6458,EEA,TERMINAL PASSEGGERI,,,Brindisi,BR,Puglia
+IT2140A,traffic,urban,13.2297,46.0708,EEA,Udine - via S.Daniele,,,Udine,UD,Friuli-Venezia Giulia
+IT2141A,background,rural,15.3867,41.6308,EEA,Posta del Principe,,,San Severo,FG,Puglia
+IT2142A,background,rural,15.4408,41.5467,EEA,Azienda Russo,,,Lucera,FG,Puglia
+IT2143A,traffic,suburban,17.2842,40.9614,EEA,,,,Monopoli,BA,Puglia
+IT2144A,industrial,suburban,16.7661,41.1078,EEA,EN02 - ass. ecologia,,,Modugno,BA,Puglia
+IT2145A,industrial,urban,16.7817,41.0872,EEA,EN03 - VIGILI URBANI,,,Modugno,BA,Puglia
+IT2146A,industrial,suburban,16.7878,41.1144,EEA,EN04 - SAN PAOLO,,,Modugno,BA,Puglia
+IT2148A,background,suburban,17.5125,40.6492,EEA,Ceglie Messapica,,,Ceglie Messapica,BR,Puglia
+IT2149A,background,rural,17.4158,40.7428,EEA,Cisternino,,,Cisternino,BR,Puglia
+IT2150A,background,rural,18.125,40.4033,EEA,Surbo ENEL,,,Surbo,LE,Puglia
+IT2151A,background,suburban,18.0472,40.4894,EEA,Torchiarolo ENEL,,,Torchiarolo,BR,Puglia
+IT2152A,background,suburban,13.2714,45.822,EEA,,,,Torviscosa,UD,Friuli-Venezia Giulia
+IT2153A,background,urban,11.0978,43.7931,EEA,FI-SIGNA,,,Signa,FI,Toscana
+IT2154A,background,urban,10.5242,42.9319,EEA,LI-PIOMBINO-PARCO-VIII-MARZO,,,Piombino,LI,Toscana
+IT2155A,background,rural-nearcity,8.206,44.397,EEA,Cengio SV - Rio Parasacco,ARPAL,cengiosvrioparasacco,Cengio,SV,Liguria
+IT2156A,traffic,urban,10.6228,44.7003,EEA,TIMAVO,,,Reggio nell'Emilia,RE,Emilia-Romagna
+IT2158A,background,rural,12.4017,43.9081,EEA,SAN LEO,,,San Leo,RN,Emilia-Romagna
+IT2159A,background,suburban,13.4894,42.33,EEA,,,,L'Aquila,AQ,Abruzzo
+IT2160A,background,rural,13.3508,42.4128,EEA,,,,L'Aquila,AQ,Abruzzo
+IT2161A,background,suburban,14.1036,41.7794,EEA,Castel di Sangro,,,Castel di Sangro,AQ,Abruzzo
+IT2162A,background,urban,13.7261,42.6656,EEA,,,,Teramo,TE,Abruzzo
+IT2163A,background,rural,14.0289,42.1194,EEA,,,,Sant'Eufemia a Maiella,PE,Abruzzo
+IT2164A,background,rural,14.0678,42.3581,EEA,,,,Cepagatti,PE,Abruzzo
+IT2165A,background,suburban,14.3558,42.2931,EEA,,,,Ortona,CH,Abruzzo
+IT2166A,background,urban,14.1378,42.3461,EEA,Scuola Antonelli,,,Chieti,CH,Abruzzo
+IT2167A,background,suburban,14.2792,42.4214,EEA,Francavilla,,,Francavilla al Mare,CH,Abruzzo
+IT2168A,background,urban,7.6491,45.0249,EEA,,,,Torino,TO,Piemonte
+IT2169A,background,rural,13.302,45.8421,EEA,Castions d.M. - via della Villa,,,Bagnaria Arsa,UD,Friuli-Venezia Giulia
+IT2170A,industrial,rural,13.2621,45.8108,EEA,Malisana - via del Pino,,,Torviscosa,UD,Friuli-Venezia Giulia
+IT2171A,traffic,urban,11.7954,42.0941,EEA,,,,Civitavecchia,RM,Lazio
+IT2172A,traffic,urban,11.7983,42.0993,EEA,,,,Civitavecchia,RM,Lazio
+IT2173A,background,urban,13.5705,41.2231,EEA,Gaeta Porto,,,Gaeta,LT,Lazio
+IT2174A,traffic,urban,12.8917,41.4511,EEA,,,,Latina,LT,Lazio
+IT2175A,background,urban,12.4132,42.3018,EEA,Civita Castellana via Petrarca,,,Civita Castellana,VT,Lazio
+IT2177A,traffic,urban,13.8794,42.9444,EEA,San Benedetto del Tronto,,,San Benedetto del Tronto,AP,Marche
+IT2178A,background,rural,7.8436,45.6335,EEA,,,,Lillianes,AO,Valle d'Aosta/Vallée d'Aoste
+IT2179A,background,urban,7.3099,45.7308,EEA,,,,Aosta,AO,Valle d'Aosta/Vallée d'Aoste
+IT2180A,background,suburban,14.4812,41.4845,EEA,,,,Bojano,CB,Molise
+IT2181A,background,rural,13.5416,45.7277,EEA,,,,Grado,GO,Friuli-Venezia Giulia
+IT2182A,background,suburban,13.4747,46.5101,EEA,Ugovizza - via Stazione,,,Malborghetto Valbruna,UD,Friuli-Venezia Giulia
+IT2183A,background,urban,10.3327,43.5689,EEA,LI-LA-PIRA,,,Livorno,LI,Toscana
+IT2184A,traffic,urban,11.325,43.3378,EEA,SI-BRACCI,,,Siena,SI,Toscana
+IT2185A,background,suburban,16.3858,39.4968,EEA,,,,Acri,CS,Calabria
+IT2186A,background,suburban,16.3188,39.0043,EEA,,,,Platania,CZ,Calabria
+IT2187A,background,suburban,16.3267,38.5775,EEA,,,,Serra San Bruno,VV,Calabria
+IT2188A,background,suburban,15.8885,38.0471,EEA,,,,Roccaforte del Greco,RC,Calabria
+IT2189A,background,suburban,16.2322,39.0752,EEA,,,,Martirano Lombardo,CZ,Calabria
+IT2190A,background,suburban,16.8551,38.9342,EEA,,,,Botricello,CZ,Calabria
+IT2191A,background,urban,16.1606,39.615,EEA,,,,Roggiano Gravina,CS,Calabria
+IT2192A,background,suburban,17.0098,39.1877,EEA,,,,Rocca di Neto,KR,Calabria
+IT2193A,background,urban,15.9161,38.483,EEA,,,,San Ferdinando,RC,Calabria
+IT2194A,industrial,urban,17.1081,39.2165,EEA,,,,Strongoli,KR,Calabria
+IT2195A,industrial,urban,17.1014,39.107,EEA,,,,Crotone,KR,Calabria
+IT2196A,traffic,suburban,14.8297,40.9561,EEA,,,,Montefredane,AV,Campania
+IT2197A,background,suburban,13.8889,41.4211,EEA,,,,Rocca d'Evandro,CE,Campania
+IT2198A,traffic,suburban,14.7779,40.7035,EEA,,,,Salerno,SA,Campania
+IT2199A,traffic,urban,14.6388,41.0631,EEA,,,,Montesarchio,BN,Campania
+IT2200A,traffic,suburban,12.5019,45.9509,EEA,,,,Sacile,PN,Friuli-Venezia Giulia
+IT2201A,traffic,urban,12.6559,45.9626,EEA,Pordenone - via Marconi,,,Pordenone,PN,Friuli-Venezia Giulia
+IT2202A,industrial,suburban,15.8914,40.2884,EEA,GRUMENTO 3,,,Grumento Nova,PZ,Basilicata
+IT2203A,industrial,rural,15.9007,40.3349,EEA,VIGGIANO 1,,,Viggiano,PZ,Basilicata
+IT2204A,industrial,rural,15.8674,40.3242,EEA,VIGGIANO - MASSERIA DE BLASIIS,,,Viggiano,PZ,Basilicata
+IT2205A,industrial,rural,15.9548,40.3156,EEA,VIGGIANO - COSTA MOLINA SUD 1,,,Viggiano,PZ,Basilicata
+IT2206A,background,rural-nearcity,14.345,37.0225,EEA,Gela - Biviere,,,Gela,CL,Sicilia
+IT2207A,background,urban,14.2238,37.0757,EEA,,,,Gela,CL,Sicilia
+IT2208A,background,urban,14.2673,37.0733,EEA,,,,Gela,CL,Sicilia
+IT2209A,background,urban,11.8734,44.2856,EEA,,,,Faenza,RA,Emilia-Romagna
+IT2210A,industrial,suburban,14.8246,40.8356,EEA,,,,Solofra,AV,Campania
+IT2211A,industrial,suburban,14.401,40.9797,EEA,Acerra Zona Industriale,,,Acerra,NA,Campania
+IT2212A,background,urban,14.4813,40.9243,EEA,San Vitaliano Scuola Elementare Marconi,,,San Vitaliano,NA,Campania
+IT2213A,background,suburban,14.7024,40.711,EEA,,,,Cava de' Tirreni,SA,Campania
+IT2214A,traffic,urban,14.6435,40.7404,EEA,,,,Nocera Inferiore,SA,Campania
+IT2215A,background,suburban,14.8361,41.1469,EEA,,,,Benevento,BN,Campania
+IT2216A,background,suburban,14.2987,40.9146,EEA,Casoria Scuola Palizzi (CAM),,,Casoria,NA,Campania
+IT2217A,background,suburban,14.4381,40.7606,EEA,,,,Torre Annunziata,NA,Campania
+IT2218A,traffic,suburban,14.424,40.9905,EEA,San Felice a Cancello Complesso scolastico,,,San Felice a Cancello,CE,Campania
+IT2219A,traffic,urban,14.3698,40.9411,EEA,,,,Acerra,NA,Campania
+IT2220A,industrial,suburban,14.1508,41.1686,EEA,,,,Pignataro Maggiore,CE,Campania
+IT2221A,industrial,urban,14.2057,40.8449,EEA,Tirrenopower Via Epomeo,,,Napoli,NA,Campania
+IT2222A,industrial,suburban,14.0922,41.1853,EEA,,,,Sparanise,CE,Campania
+IT2223A,industrial,suburban,14.35,40.8864,EEA,Tirrenopower Volla,,,Volla,NA,Campania
+IT2224A,industrial,suburban,14.2028,40.991,EEA,,,,Teverola,CE,Campania
+IT2225A,industrial,suburban,14.287,40.9951,EEA,,,,Orta di Atella,CE,Campania
+IT2226A,industrial,suburban,14.3895,40.9209,EEA,Pomigliano d'Arco Area ASI,,,Pomigliano d'Arco,NA,Campania
+IT2227A,traffic,urban,14.7855,40.9188,EEA,Avellino Scuola Alighieri,,,Avellino,AV,Campania
+IT2228A,background,urban,14.78,41.1157,EEA,,,,Benevento,BN,Campania
+IT2229A,traffic,urban,9.955,44.1109,EEA,Sarzana SP - Pertini,ARPAL,sarzanasppertini,Sarzana,SP,Liguria
+IT2230A,background,urban,10.5172,44.9247,EEA,VIADANA,,,Viadana,MN,Lombardia
+IT2231A,traffic,urban,12.2161,45.6588,EEA,TV - S. Agnese,ARPAV,500030755,Treviso,TV,Veneto
+IT2232A,background,urban,9.167,45.5476,EEA,,,,Cormano,MI,Lombardia
+IT2233A,background,urban,7.3043,45.7344,EEA,Aosta Liconi,,,Aosta,AO,Valle d'Aosta/Vallée d'Aoste
+IT2234A,industrial,suburban,7.3296,45.7307,EEA,,,,Aosta,AO,Valle d'Aosta/Vallée d'Aoste
+IT2235A,industrial,rural-nearcity,16.6576,38.8771,EEA,,,,Simeri Crichi,CZ,Calabria
+IT2236A,industrial,rural-nearcity,16.2176,39.711,EEA,,,,Altomonte,CS,Calabria
+IT2237A,industrial,rural-nearcity,16.5413,39.652,EEA,,,,Corigliano-Rossano,CS,Calabria
+IT2238A,industrial,suburban,16.0718,38.399,EEA,,,,Polistena,RC,Calabria
+IT2239A,background,urban,10.5599,44.0056,EEA,LU-FORNOLI,,,Bagni di Lucca,LU,Toscana
+IT2240A,background,urban,10.5005,43.8328,EEA,LU-SAN-CONCORDIO,,,Lucca,LU,Toscana
+IT2241A,traffic,urban,10.1328,44.0311,EEA,MS-MARINA-VECCHIA,,,Massa,MS,Toscana
+IT2242A,background,urban,11.4669,43.623,EEA,FI-FIGLINE,,,Figline e Incisa Valdarno,FI,Toscana
+IT2243A,background,urban,11.0301,45.433,EEA,VR-Giarol Grande,ARPAV,500031115,Verona,VR,Veneto
+IT2245A,traffic,urban,12.2128,46.1438,EEA,BL - La Cerva,ARPAV,500031117,Belluno,BL,Veneto
+IT2246A,industrial,suburban,12.2234,41.7748,EEA,,,,Fiumicino,RM,Lazio
+IT2247A,background,urban,12.237,41.7682,EEA,Villa Guglielmi,,,Fiumicino,RM,Lazio
+IT2248A,background,rural,11.7932,42.1373,EEA,Aurelia,,,Civitavecchia,RM,Lazio
+IT2249A,background,rural,11.7427,42.16,EEA,S. Agostino,,,Civitavecchia,RM,Lazio
+IT2250A,traffic,urban,11.7844,42.1022,EEA,,,,Civitavecchia,RM,Lazio
+IT2251A,background,urban,11.8177,42.0988,EEA,Faro,,,Civitavecchia,RM,Lazio
+IT2252A,background,urban,11.8094,42.0818,EEA,Campo dell'Oro,,,Civitavecchia,RM,Lazio
+IT2253A,background,urban,11.8159,42.0736,EEA,S. Gordiano,,,Civitavecchia,RM,Lazio
+IT2254A,background,rural,11.9,42.161,EEA,Allumiere Aldo Moro,,,Allumiere,RM,Lazio
+IT2255A,background,rural,11.9356,42.1525,EEA,,,,Tolfa,RM,Lazio
+IT2256A,background,rural,11.7664,42.2404,EEA,,,,Tarquinia,VT,Lazio
+IT2257A,background,suburban,11.8943,42.2686,EEA,Monte Romano,,,Monte Romano,VT,Lazio
+IT02258A,background,suburban,11.8335,42.0424,EEA,,,,Santa Marinella,RM,Lazio
+IT2259A,background,suburban,8.7977,44.4284,EEA,Genova - Ungaretti,ARPAL,genovaungaretti,Genova,GE,Liguria
+IT2260A,background,rural-nearcity,13.855,45.6473,EEA,,,,Trieste,TS,Friuli-Venezia Giulia
+IT2261A,traffic,urban,13.789,45.6544,EEA,Trieste - P.zza Volontari Giuliani,,,Trieste,TS,Friuli-Venezia Giulia
+IT2262A,background,urban,13.756,45.6423,EEA,Trieste - P.zza Carlo Alberto,,,Trieste,TS,Friuli-Venezia Giulia
+IT2263A,industrial,suburban,13.7838,45.6206,EEA,Trieste - via Ponticello,,,Trieste,TS,Friuli-Venezia Giulia
+IT2264A,industrial,urban,11.7883,42.0969,EEA,Civitavecchia Porto,,,Civitavecchia,RM,Lazio
+IT2265A,traffic,urban,11.8065,42.0868,EEA,,,,Civitavecchia,RM,Lazio
+IT2266A,traffic,urban,7.3156,45.7422,EEA,,,,Aosta,AO,Valle d'Aosta/Vallée d'Aoste
+IT2267A,background,suburban,7.3549,45.6102,EEA,,,,Cogne,AO,Valle d'Aosta/Vallée d'Aoste
+IT2268A,background,urban,14.9758,40.6111,EEA,Battipaglia parco fiume,,,Battipaglia,SA,Campania
+IT2269A,background,urban,14.8045,40.6614,EEA,,,,Salerno,SA,Campania
+IT2270A,background,urban,14.3493,40.8159,EEA,Portici parco reggia,,,Portici,NA,Campania
+IT2271A,traffic,urban,14.2114,40.9755,EEA,,,,Aversa,CE,Campania
+IT2272A,background,urban,14.1225,40.8229,EEA,Pozzuoli Villa Avellino,,,Pozzuoli,NA,Campania
+IT2273A,industrial,suburban,15.5283,40.487,EEA,,,,Polla,SA,Campania
+IT2274A,background,suburban,13.5325,37.2919,EEA,Porto Empedocle,,,Porto Empedocle,AG,Sicilia
+IT2275A,background,urban,15.5465,38.1743,EEA,ME - Villa Dante,,,Messina,ME,Sicilia
+IT2276A,background,urban,15.0968,41.156,EEA,,,,Ariano Irpino,AV,Campania
+IT2277A,background,suburban,14.1794,40.7989,EEA,Parco Virgiliano,,,Napoli,NA,Campania
+IT2278A,traffic,urban,8.512,44.3329,EEA,Albisola S. SV - VIII Maggio,ARPAL,albisolassvviiimaggio,Albisola Superiore,SV,Liguria
+IT2279A,traffic,suburban,11.6333,46.6876,EEA,,,,Bressanone/Brixen,BZ,Trentino-Alto Adige/Südtirol
+IT2280A,background,urban,13.7661,45.6405,EEA,Trieste - P.le Rosmini,,,Trieste,TS,Friuli-Venezia Giulia
+IT2281A,background,suburban,13.594,37.307,EEA,AG - ASP,,,Agrigento,AG,Sicilia
+IT2282A,background,urban,8.6204,45.4397,EEA,Novara - Arpa,,,Novara,NO,Piemonte
+IT2283A,background,rural-regional,15.2987,40.4706,EEA,Ottati Alburni,,,Ottati,SA,Campania
+IT2284A,industrial,suburban,7.3219,45.7324,EEA,AOSTA I maggio,,,Aosta,AO,Valle d'Aosta/Vallée d'Aoste
+IT2285A,background,suburban,11.2232,46.2641,EEA,,,,Cortina sulla strada del vino/Kurtinig an der Weinstraße,BZ,Trentino-Alto Adige/Südtirol
+IT2286A,industrial,suburban,8.4457,44.2618,EEA,Vado L. SV - De Litta,ARPAL,vadolsvdelitta,Vado Ligure,SV,Liguria
+IT2287A,background,urban,13.3465,38.1307,EEA,,,,Palermo,PA,Sicilia
+IT2288A,background,urban,15.2476,38.2315,EEA,a2a - Milazzo,,,Milazzo,ME,Sicilia
+IT2289A,industrial,urban,13.4923,43.6059,EEA,LABORATORIO MOBILE,,,Ancona,AN,Marche
+IT2290A,industrial,rural,16.0975,40.364,EEA,,,,Guardia Perticara,PZ,Basilicata
+IT2291A,industrial,rural,16.1474,40.6205,EEA,,,,Tricarico,MT,Basilicata
+IT2292A,background,rural-regional,7.8639,44.082,EEA,Pornassio IM - Col di Nava,ARPAL,pornassioimcoldinava,Pornassio,IM,Liguria
+IT2293A,background,urban,13.5445,45.803,EEA,Monfalcone - Area verde,,,Monfalcone,GO,Friuli-Venezia Giulia
+IT2294A,background,suburban,7.6853,44.7043,EEA,Cavallermaggiore - Galilei,,,Cavallermaggiore,CN,Piemonte
+IT2297A,background,urban,13.3465,38.1051,EEA,PA - UNIPA,,,Palermo,PA,Sicilia
+IT2298A,background,suburban,8.7046,44.5084,EEA,,,,Masone,GE,Liguria
+IT2299A,background,urban,8.281,44.3995,EEA,Cairo M. SV - Villa Sanguinetti,ARPAL,cairomsvvillasanguinetti,Cairo Montenotte,SV,Liguria
+IT2300A,traffic,urban,10.2319,45.5386,EEA,BRESCIA – VIA TARTAGLIA,,,Brescia,BS,Lombardia
+IT2301A,background,urban,10.2564,45.5087,EEA,,,,Brescia,BS,Lombardia
+IT2302A,background,urban,9.3295,44.3191,EEA,Chiavari GE - Devoto,ARPAL,chiavarigedevoto,Chiavari,GE,Liguria
+IT2303A,industrial,suburban,8.4426,44.2531,EEA,Bergeggi SV - Capo Vado,ARPAL,bergeggisvcapovado,Bergeggi,SV,Liguria
+IT2304A,industrial,rural,8.41,44.3776,EEA,Savona - Monte San Giorgio,ARPAL,savonamontesangiorgio,Savona,SV,Liguria
+IT2305A,background,rural,11.9235,42.1529,EEA,Tolfa Braccianese,,,Tolfa,RM,Lazio
+IT2306A,background,urban,13.5899,37.3064,EEA,AG - Centro,,,Agrigento,AG,Sicilia
+IT2307A,background,suburban,13.5516,37.2992,EEA,,,,Agrigento,AG,Sicilia
+IT2308A,background,urban,13.5041,38.0861,EEA,Bagheria,,,Bagheria,PA,Sicilia
+IT2309A,background,suburban,15.2312,38.1603,EEA,Barcellona Pozzo di Gotto,,,Barcellona Pozzo di Gotto,ME,Sicilia
+IT2310A,traffic,urban,14.0511,37.4898,EEA,Caltanissetta,,,Caltanissetta,CL,Sicilia
+IT2311A,traffic,urban,15.0752,37.5116,EEA,CT - Ospedale Garibaldi,,,Catania,CT,Sicilia
+IT2312A,background,urban,14.2613,37.0651,EEA,Gela - Tribunale,,,Gela,CL,Sicilia
+IT2313A,background,rural-remote,12.5979,35.5028,EEA,,,,Lampedusa e Linosa,AG,Sicilia
+IT2314A,background,urban,14.8387,36.7295,EEA,Pozzallo,,,Pozzallo,RG,Sicilia
+IT2315A,background,suburban,15.1011,37.5787,EEA,San Giovanni La Punta,,,San Giovanni la Punta,CT,Sicilia
+IT2316A,background,suburban,15.1318,37.0963,EEA,Solarino,,,Solarino,SR,Sicilia
+IT2317A,background,suburban,15.268,37.0858,EEA,SR - ASP Pizzuta,,,Siracusa,SR,Sicilia
+IT2318A,background,rural-regional,12.718,37.8825,EEA,TP - Diga Rubino,,,Trapani,TP,Sicilia
+IT2319A,traffic,urban,12.3231,45.4356,EEA,VE- Rio Novo,ARPAV,500032515,Venezia,VE,Veneto
+IT2320A,industrial,suburban,11.3782,45.4784,EEA,,,,Zermeghedo,VI,Veneto
+IT2321A,background,urban,12.5082,45.9575,EEA,Sacile - via Gramsci,,,Sacile,PN,Friuli-Venezia Giulia
+IT2322A,industrial,suburban,12.6789,42.5723,EEA,,,,Terni,TR,Umbria
+IT2323A,traffic,urban,8.949,44.5678,EEA,Busalla GE - Suardi,ARPAL,busallagesuardi,Busalla,GE,Liguria
+IT2324A,background,urban,13.6161,45.9365,EEA,Gorizia - via Duca D'Aosta 117,,,Gorizia,GO,Friuli-Venezia Giulia
+IT2325A,background,rural,13.1466,45.7956,EEA,,,,Carlino,UD,Friuli-Venezia Giulia
+IT2326A,background,suburban,13.2175,45.8202,EEA,S.Giorgio di Nogaro - via dell'Istria,,,San Giorgio di Nogaro,UD,Friuli-Venezia Giulia
+IT2327A,background,urban,8.8925,44.4344,EEA,Genova - Rivarolo Cervetto,ARPAL,genovarivarolocervetto,Genova,GE,Liguria
+IT2329A,background,urban,13.1404,41.7319,EEA,ANAGNI San Francesco,,,Anagni,FR,Lazio
+ARPAV-500000203,industrial,urban,11.909321,45.394699,dell'agenzia regionale,Aps1,ARPAV,500000203,Padova,PD,Veneto
+ARPAV-500000204,industrial,urban,11.907395,45.414677,dell'agenzia regionale,Aps2,ARPAV,500000204,Padova,PD,Veneto
+ARPAV-500031680,background,urban,11.744088,45.237991,dell'agenzia regionale,Monselice,ARPAV,500031680,Monselice,PD,Veneto
+ARPAV-500035593,industrial,,12.253856,45.422625,dell'agenzia regionale,VE - Punta Fusina,ARPAV,500035593,Venezia,VE,Veneto
+ARPAV-500031042,background,urban,11.991165,45.857729,dell'agenzia regionale,Pederobba,ARPAV,500031042,Pederobba,TV,Veneto
+ARPAS-CENNM1,,,9.025502685040747,39.45845969183306,dell'agenzia regionale,Nuraminis - SP 33,ARPAS,CENNM1,Nuraminis,CA,Sardegna
+ARPAS-CENPT1,,,8.41217272738838,40.83332001607154,dell'agenzia regionale,Porto Torres - Via Pertini,ARPAS,CENPT1,Porto Torres,SS,Sardegna
+ARPAS-CENS10,,,9.50129972845762,40.91295009095609,dell'agenzia regionale,Olbia - Via Roma,ARPAS,CENS10,Olbia,OT,Sardegna
+ARPAS-CENSN1,,,9.68708832292832,40.569864322752345,dell'agenzia regionale,Siniscola - Via Napoli,ARPAS,CENSN1,Siniscola,NU,Sardegna
+ARPAS-CEOLB1,,,9.495136942795602,40.92888507483206,dell'agenzia regionale,Olbia - Via Fausto Noce,ARPAS,CEOLB1,Olbia,OT,Sardegna
+ARPAL-imperiacampoatletica,,,7.9908349,43.8762136,dall'indirizzo,Imperia - Campo Atletica,ARPAL,imperiacampoatletica,Imperia,IM,Liguria
+ARPAL-cairomsvmazzucca,industrial,suburban,8.2745606,44.3992684,"centro del comune, approssimata",Cairo M. SV - Mazzucca,ARPAL,cairomsvmazzucca,Cairo Montenotte,SV,Liguria
+ARPAL-carcaresvnazionale,traffic,suburban,8.2965313,44.3510138,dall'indirizzo,Carcare SV - Nazionale,ARPAL,carcaresvnazionale,Carcare,SV,Liguria
+ARPAL-quilianosvpilalunga,background,suburban,8.429394,44.2886015,dall'indirizzo,Quiliano SV - Pilalunga,ARPAL,quilianosvpilalunga,Quiliano,SV,Liguria
+ARPAL-vadolsvaurelia,industrial,urban,8.4398418,44.2748924,dall'indirizzo,Vado L. SV - Aurelia,ARPAL,vadolsvaurelia,Vado Ligure,SV,Liguria
+ARPAL-minicabina02,,,8.9151446,44.4251495,dall'indirizzo,Mini Cabina 02,ARPAL,minicabina02,Genova,GE,Liguria
+ARPAL-campoligurege,,,8.698153,44.537644,"centro del comune, approssimata",Campo Ligure GE,ARPAL,campoligurege,Campo Ligure,GE,Liguria
+ARPAL-laspeziaamendola,traffic,urban,9.8217022,44.1033871,"centro del comune, approssimata",La Spezia - Amendola,ARPAL,laspeziaamendola,La Spezia,SP,Liguria
+ARPAL-laspeziasanciprianolibert,traffic,urban,9.8217022,44.1033871,"centro del comune, approssimata",La Spezia - San Cipriano/Libertà,ARPAL,laspeziasanciprianolibert,La Spezia,SP,Liguria
+IT2339A,,,8.96563,44.40444,ISPRA,GENOVA - GASTALDI EX SAIWA,,,Genova,GE,Liguria
+IT2337A,,,9.83874,44.06453,ISPRA,PORTO VENERE SP - PEZZINO,,,Portovenere,SP,Liguria
