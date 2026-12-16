@@ -401,10 +401,10 @@ def main():
     tutto = una_fonte_per_stazione(unisci_archivio(giorn, archivio))
     tutto.to_csv(archivio, index=False, date_format="%Y-%m-%d")
 
-    # Ultimo giorno "completo": il più recente con almeno metà delle stazioni
-    # che hanno trasmesso di solito nell'ultima settimana (oggi è sempre parziale)
+    # Ultimo giorno "completo": il più recente con almeno tre quarti dei punti di misura
+    # di un giorno tipico degli ultimi dieci (oggi e ieri di solito sono ancora parziali)
     per_giorno = tutto.groupby("data").size()
-    soglia = per_giorno.tail(8).median() / 2
+    soglia = per_giorno.tail(10).median() * 0.75
     ultimo = per_giorno[per_giorno >= soglia].index.max()
     tutto[tutto["data"] == ultimo].to_csv(
         args.out / "pm10_italia_ultimo_giorno.csv", index=False, date_format="%Y-%m-%d")

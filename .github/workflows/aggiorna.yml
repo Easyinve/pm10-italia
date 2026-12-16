@@ -2,10 +2,10 @@ name: Aggiorna la mappa del PM10
 
 on:
   schedule:
-    # 7:30 e 15:30 in inverno (ora italiana): ISPRA e le ARPA pubblicano il giorno precedente
-    # in mattinata, il secondo giro raccoglie chi arriva in ritardo
-    - cron: "30 6 * * *"
-    - cron: "30 14 * * *"
+    # ogni tre ore: GitHub avvia i giri programmati con ore di ritardo e a volte li salta,
+    # e ISPRA mostra il giorno precedente solo fino a mezzanotte, completandolo durante il giorno.
+    # Così almeno un giro cade in ogni giornata e l'ultimo prende i dati più completi.
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 permissions:

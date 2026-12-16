@@ -33,7 +33,7 @@ regionali danno solo gli ultimi giorni, quindi lo storico si costruisce un giorn
 
 ## Come funziona
 
-Il workflow [`aggiorna.yml`](.github/workflows/aggiorna.yml) gira due volte al giorno:
+Il workflow [`aggiorna.yml`](.github/workflows/aggiorna.yml) gira ogni tre ore:
 
 1. scarica l'archivio dalla release;
 2. lancia `pm10_italia.py`, che aggiorna l'archivio e rigenera la mappa;
